@@ -18,13 +18,13 @@ function CareerCard({
   return (
     <article
       className={cn(
-        "rounded-xl border border-border bg-background/60 p-4",
+        "h-[7.25rem] rounded-xl border border-border bg-background/60 p-4",
         className,
       )}
     >
-      <div className="mb-3 flex items-center gap-2.5">
+      <div className="mb-3 flex items-start gap-2.5">
         {event.logo ? (
-          <span className="relative size-[18px] shrink-0 overflow-hidden rounded-full">
+          <span className="relative mt-px size-[18px] shrink-0 overflow-hidden rounded-full">
             <Image
               src={event.logo.src}
               alt={event.logo.alt || ""}
@@ -34,11 +34,11 @@ function CareerCard({
             />
           </span>
         ) : (
-          <span className="inline-flex size-[18px] shrink-0 items-center justify-center rounded-full border border-border bg-muted text-[9px] font-bold text-muted-foreground">
+          <span className="mt-px inline-flex size-[18px] shrink-0 items-center justify-center rounded-full border border-border bg-muted text-[9px] font-bold text-muted-foreground">
             F
           </span>
         )}
-        <span className="truncate text-[11px] text-muted-foreground">
+        <span className="line-clamp-2 min-h-[2.75em] min-w-0 text-[11px] leading-snug text-muted-foreground">
           {event.company}
         </span>
       </div>
@@ -92,18 +92,19 @@ function columnRange(column: CareerColumn): { left: string; width: string } {
   const inset = 0.4;
   const step = 100 / YEAR_LAST;
 
-  // Mecor anchors to the far left; Freelance begins immediately after it.
-  if (column.id === "mecor") {
+  // Yorkshire starts at 2026 and extends a little past the 2025 marker.
+  const yorkshireEnd = yearPos(1) + step * 0.35;
+  if (column.id === "yorkshire") {
     return {
       left: `${inset}%`,
-      width: `${Math.max(yearPos(1) - inset * 2, 7)}%`,
+      width: `${yorkshireEnd - inset * 2}%`,
     };
   }
   // Boundary between Freelance and Dash, pulled back from the 2023 marker into 2024
   const freelanceDashSplit = yearPos(yearIndex("2023")) - step * 0.4;
 
   if (column.id === "freelance") {
-    const leftPct = yearPos(1);
+    const leftPct = yorkshireEnd;
     return {
       left: `${leftPct + inset}%`,
       width: `${freelanceDashSplit - leftPct - inset * 2}%`,
@@ -150,10 +151,10 @@ export function CareerJourney() {
           />
 
           {/*
-            Mecor sits at the far left; Freelance starts immediately after.
+            Yorkshire sits at the far left; Freelance starts immediately after.
             Remaining roles stretch across their year ranges. Youverify stacks under Xend.
           */}
-          <div className="relative h-[230px]">
+          <div className="relative h-[248px]">
             {careerColumns.map((column, index) => {
               const style = columnRange(column);
               const stacked = column.events.length > 1;
@@ -174,7 +175,7 @@ export function CareerJourney() {
                       key={event.id}
                       event={event}
                       className={
-                        column.id === "mecor" ? "shadow-sm" : undefined
+                        column.id === "yorkshire" ? "shadow-sm" : undefined
                       }
                     />
                   ))}

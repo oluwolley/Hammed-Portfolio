@@ -14,7 +14,7 @@ export const siteConfig: SiteConfig = {
     height: 1024,
   },
   intro:
-    "Hey, I'm currently a design expert at Mecor Intelligence. I turn ideas into clear flows, prototype and intuitive product that make products easier to use.",
+    "Hey, I'm currently a UX Designer at Yorkshire Building Society. I turn ideas into clear flows, prototype and intuitive product that make products easier to use.",
   quote: [
     "I turn ideas into clear flows, prototype and intuitive product that make products easier to use.",
     "I'm a Product designer who codes (using AI), we call that vibe coding in this AI era.",
@@ -22,7 +22,7 @@ export const siteConfig: SiteConfig = {
   ],
   social: {
     twitter: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/shotola/",
     dribbble: "",
     webflow: "",
     github: "",

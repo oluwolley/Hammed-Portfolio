@@ -64,7 +64,7 @@ export type PlaygroundItem = {
 
 export const homeAbout = {
   headline:
-    "Hey, I'm currently a design expert at Mecor Intelligence. Previously at Dash, Xend, Youverify and GreatBrands",
+    "Hey, I'm currently a UX Designer at Yorkshire Building Society. Previously at Dash, Xend, Youverify and GreatBrands",
   body: "I turn ideas into clear flows, prototype and intuitive product that make products easier to use. I also vibe code",
   portrait: {
     src: "/images/home/profile.png",
@@ -234,21 +234,21 @@ export const careerYears = [
 
 export const careerColumns: CareerColumn[] = [
   {
-    id: "mecor",
+    id: "yorkshire",
     startYear: "2026",
     endYear: "2026",
     events: [
       {
-        id: "mecor",
-        company: "Mecor Intelligence",
-        role: "Design Expert",
+        id: "yorkshire",
+        company: "Yorkshire Building Society",
+        role: "UX Designer",
         period: "2026",
         year: "2026",
         logo: {
-          src: "/images/home/career/mecor.png",
+          src: "/images/home/career/yorkshire.png",
           alt: "",
-          width: 36,
-          height: 36,
+          width: 439,
+          height: 439,
         },
       },
     ],
@@ -312,7 +312,7 @@ export const careerColumns: CareerColumn[] = [
         period: "2021",
         year: "2021",
         logo: {
-          src: "/images/home/career/youverify.png",
+          src: "/images/home/career/youverify-logo.png",
           alt: "",
           width: 36,
           height: 36,
@@ -328,11 +328,11 @@ export const careerColumns: CareerColumn[] = [
       {
         id: "greatbrands",
         company: "Great brands (BA Distribution)",
-        role: "UI/UX designer",
+        role: "UI/UX Designer",
         period: "2019 - 2021",
         year: "2019",
         logo: {
-          src: "/images/home/career/greatbrands.png",
+          src: "/images/home/career/greatbrands-logo.png",
           alt: "",
           width: 36,
           height: 36,
