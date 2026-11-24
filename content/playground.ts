@@ -103,21 +103,15 @@ export const playgroundTiles: PlaygroundTile[] = [
     device: [33, 33, 610, 390],
   },
   {
-    id: "bank-transfer",
-    background: "#ECFFFC",
+    id: "savings-overview",
+    background: "#BF4B28",
     size: TALL,
     image: {
-      src: "/images/playground/bank-transfer.png",
-      alt: "Pay with bank transfer screen listing the steps and a Continue to pay button",
-      width: 491,
-      height: 1000,
+      src: "/images/playground/frame-6.webp",
+      alt: "Savings app home screen showing the total saved, a savings goal, and a linked guardian account",
+      width: 978,
+      height: 1368,
     },
-    device: [66, 30.5, 194, 395],
-    patches: [
-      [258, 198, 3, 84],
-      [259, 172, 3, 22],
-      [258, 193, 3, 5],
-    ],
   },
   {
     id: "savings-home",

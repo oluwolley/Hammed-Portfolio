@@ -75,15 +75,15 @@ export const homeAbout = {
   facts: [
     {
       label: "Role",
-      body: "Product designer and vibe coder. I love getting hands dirty in figma and i now enjoy implementing my deign using AI tools too.",
+      body: "UX and Product Designer & Design Engineering. I love getting my hands dirty in Figma and bringing my designs to life with AI-assisted coding tools.",
     },
     {
       label: "Focus",
-      body: "My main focus is product design & Vibe code, but I also dabble in brand & illustration.",
+      body: "End-to-end Design, Product Thinking, User Research, Customer Retention.",
     },
     {
       label: "Stack",
-      body: "Cursor, Claude Code, Codex, Figma, User testing, Miro, Figjam",
+      body: "Figma, Cursor, Claude Code, Codex, FigJam, Miro, GitHub, Protopie, Rive, Adobe",
     },
   ] satisfies AboutFact[],
 };
@@ -236,13 +236,13 @@ export const careerColumns: CareerColumn[] = [
   {
     id: "yorkshire",
     startYear: "2026",
-    endYear: "2026",
+    endYear: "2025",
     events: [
       {
         id: "yorkshire",
         company: "Yorkshire Building Society",
         role: "UX Designer",
-        period: "2026",
+        period: "2025 - 2026",
         year: "2026",
         logo: {
           src: "/images/home/career/yorkshire.png",
@@ -256,14 +256,14 @@ export const careerColumns: CareerColumn[] = [
   {
     id: "freelance",
     startYear: "2025",
-    endYear: "2024",
+    endYear: "2023",
     events: [
       {
         id: "freelance",
         company: "Freelance",
         role: "Product Designer",
-        period: "2024 - 2026",
-        year: "2024",
+        period: "2023 - 2025",
+        year: "2025",
       },
     ],
   },
