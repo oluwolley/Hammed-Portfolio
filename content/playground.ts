@@ -95,12 +95,11 @@ export const playgroundTiles: PlaygroundTile[] = [
     size: { width: 676, height: 456 },
     wide: true,
     image: {
-      src: "/images/playground/dashboard.png",
+      src: "/images/playground/frame-5.webp",
       alt: "Web dashboard on a laptop showing a user's organization memberships",
-      width: 1600,
-      height: 1023,
+      width: 2704,
+      height: 1824,
     },
-    device: [33, 33, 610, 390],
   },
   {
     id: "savings-overview",
