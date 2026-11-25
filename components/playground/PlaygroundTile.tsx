@@ -20,7 +20,7 @@ export function PlaygroundTile({ tile }: { tile: Tile }) {
       className={cn(
         "relative overflow-hidden rounded-2xl",
         tile.wide
-          ? "col-span-2 aspect-[676/456] md:aspect-auto"
+          ? cn("col-span-2 aspect-[676/456]", tile.device && "md:aspect-auto")
           : "aspect-[326/456]",
       )}
       style={{ backgroundColor: tile.background }}
@@ -42,7 +42,7 @@ export function PlaygroundTile({ tile }: { tile: Tile }) {
           src={tile.image.src}
           alt={tile.image.alt}
           fill
-          sizes="(max-width: 768px) 50vw, 25vw"
+          sizes={tile.wide ? "(max-width: 768px) 100vw, 50vw" : "(max-width: 768px) 50vw, 25vw"}
           className="object-cover"
         />
       )}

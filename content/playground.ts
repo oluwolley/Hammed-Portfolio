@@ -125,4 +125,28 @@ export const playgroundTiles: PlaygroundTile[] = [
     },
     video: "/videos/playground/savings-home.mp4",
   },
+  {
+    id: "tern-money-overview",
+    background: "#493776",
+    size: { width: 676, height: 456 },
+    wide: true,
+    image: {
+      src: "/images/playground/tern-money-overview.webp",
+      alt: "Tern personal finance dashboard showing spending charts, transactions, and connected accounts",
+      width: 2704,
+      height: 1824,
+    },
+  },
+  {
+    id: "wayline-shipment-exceptions",
+    background: "#E2E6F0",
+    size: { width: 676, height: 456 },
+    wide: true,
+    image: {
+      src: "/images/playground/wayline-shipment-exceptions.webp",
+      alt: "Wayline shipment exceptions dashboard showing how an operator reviews a postcode mismatch",
+      width: 2704,
+      height: 1824,
+    },
+  },
 ];
