@@ -48,12 +48,6 @@
   initial-value: #ffffff;
 }
 
-@property --hero-glow {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: rgba(0, 0, 0, 0.06);
-}
-
 @property --avatar-canvas {
   syntax: "<color>";
   inherits: true;
@@ -87,8 +81,6 @@
   --p-gray-900: #141414;
   --p-gray-950: #0a0a0a;
   --p-white: #ffffff;
-  --p-hero-glow-light: rgba(0, 0, 0, 0.06);
-  --p-hero-glow-dark: rgba(255, 255, 255, 0.08);
 
   --p-radius-control: 0.375rem;
   --p-radius-panel: 0.75rem;
@@ -115,7 +107,6 @@
   --border: var(--p-gray-200);
   --accent: var(--p-gray-950);
   --accent-foreground: var(--p-white);
-  --hero-glow: var(--p-hero-glow-light);
   --avatar-canvas: var(--p-gray-150);
   --media-canvas: var(--p-gray-100);
   --media-canvas-cover: var(--p-white);
@@ -140,7 +131,6 @@
   --border: var(--p-gray-800);
   --accent: var(--p-gray-50);
   --accent-foreground: var(--p-gray-950);
-  --hero-glow: var(--p-hero-glow-dark);
   /* Mockup canvases stay product-locked so image frames don't flip with chrome */
   --avatar-canvas: var(--p-gray-150);
   --media-canvas: var(--p-gray-100);
@@ -162,7 +152,6 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-hero-glow: var(--hero-glow);
   --color-avatar-canvas: var(--avatar-canvas);
   --color-media-canvas: var(--media-canvas);
   --color-media-canvas-cover: var(--media-canvas-cover);
@@ -176,8 +165,6 @@
   --shadow-md: var(--shadow-elevated);
 
   --animate-page-in: page-in 0.45s ease-out both;
-  --animate-fade-in: fade-in 0.35s ease-out both;
-  --animate-scale-in: scale-in 0.3s ease-out both;
 }
 
 @keyframes page-in {
@@ -188,26 +175,6 @@
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes scale-in {
-  from {
-    opacity: 0;
-    transform: scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
   }
 }
 
@@ -250,8 +217,7 @@
       --muted-foreground 0.5s ease,
       --border 0.5s ease,
       --accent 0.5s ease,
-      --accent-foreground 0.5s ease,
-      --hero-glow 0.5s ease;
+      --accent-foreground 0.5s ease;
   }
 
   :focus-visible {
@@ -268,14 +234,6 @@
 @layer utilities {
   .animate-page-in {
     animation: page-in 0.45s ease-out both;
-  }
-
-  .animate-fade-in {
-    animation: fade-in 0.35s ease-out both;
-  }
-
-  .animate-scale-in {
-    animation: scale-in 0.3s ease-out both;
   }
 
   .touch-target {

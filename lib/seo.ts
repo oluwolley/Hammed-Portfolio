@@ -17,10 +17,10 @@ export function truncateDescription(text: string, max = 160): string {
 
 export function defaultOgImage() {
   return {
-    url: siteConfig.avatar?.src ?? "/images/hammed.jpg",
-    width: siteConfig.avatar?.width ?? 400,
-    height: siteConfig.avatar?.height ?? 400,
-    alt: siteConfig.avatar?.alt ?? `${siteConfig.name} portrait`,
+    url: siteConfig.avatar.src,
+    width: siteConfig.avatar.width ?? 400,
+    height: siteConfig.avatar.height ?? 400,
+    alt: siteConfig.avatar.alt,
   };
 }
 
@@ -98,7 +98,7 @@ export function buildHomeJsonLd() {
     description: siteConfig.intro,
     url: getSiteUrl(),
     email: siteConfig.email,
-    image: absoluteUrl(siteConfig.avatar?.src ?? "/images/hammed.jpg"),
+    image: absoluteUrl(siteConfig.avatar.src),
     sameAs,
   };
 

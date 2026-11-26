@@ -6,15 +6,7 @@ export const irisProject: Project = {
   role: "Product Designer",
   impact:
     "Redesigning our back-office tools to align with business needs, eliminate expensive third-party CRM dependencies, and boost customer support efficiency by 80%",
-  tagline:
-    "Designed back-office tools that streamlined customer support workflows and reduced average resolution time",
   cover: {
-    src: "/images/projects/iris/cover-card.png",
-    alt: "IRIS analytics dashboard showing call metrics, CSAT ratings, and user activities",
-    width: 4841,
-    height: 3222,
-  },
-  cardCover: {
     src: "/images/projects/iris/cover-card.png",
     alt: "IRIS analytics dashboard showing call metrics, CSAT ratings, and user activities",
     width: 4841,
@@ -24,7 +16,6 @@ export const irisProject: Project = {
   featured: true,
   order: 3,
   mediaFit: "cover",
-  related: ["xend-finance", "design-system"],
   seo: {
     title: "Iris - Streamlining back office tools",
     description:

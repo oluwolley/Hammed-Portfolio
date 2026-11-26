@@ -6,24 +6,15 @@ export const dashProject: Project = {
   role: "Product Designer",
   impact:
     "How we expanded Dash's product offering in a new market by designing a product that fosters engagement.",
-  tagline:
-    "Expanded Dash into a new market by designing an engagement driven product experience",
   cover: {
     src: "/images/projects/dash/cover.png",
     alt: "Image showing the fully designed interface of the Dash app",
     width: 2000,
     height: 1133,
   },
-  cardCover: {
-    src: "/images/projects/dash/cover-card.png",
-    alt: "Dash remittance app on two phones showing balance, transactions, and send flow",
-    width: 2445,
-    height: 1835,
-  },
   timeline: "Fintech · Bank · Remittance",
   featured: true,
   order: 1,
-  related: ["xend-finance", "iris"],
   website: "https://apps.apple.com/ng/app/Dash-app/id17677098",
   websiteLabel: "Download app",
   seo: {

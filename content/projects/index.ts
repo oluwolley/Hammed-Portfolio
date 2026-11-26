@@ -5,7 +5,7 @@ import { irisProject } from "./iris";
 import { odaProject } from "./oda";
 import { domeProject } from "./dome";
 
-export const projects: Project[] = [
+const projects: Project[] = [
   dashProject,
   xendProject,
   irisProject,
@@ -41,13 +41,4 @@ export function getAdjacentProjects(slug: string): {
     previous: index > 0 ? listed[index - 1]! : null,
     next: index < listed.length - 1 ? listed[index + 1]! : null,
   };
-}
-
-export function getRelatedProjects(slugs: string[] | undefined, currentSlug: string): Project[] {
-  if (!slugs?.length) return [];
-  return slugs
-    .filter((slug) => slug !== currentSlug)
-    .map((slug) => getProject(slug))
-    .filter((p): p is Project => p != null && p.featured)
-    .slice(0, 2);
 }

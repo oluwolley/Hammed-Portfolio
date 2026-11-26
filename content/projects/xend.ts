@@ -6,24 +6,15 @@ export const xendProject: Project = {
   role: "Product Designer",
   impact:
     "How we increased user acquisition through the redesign of the Xend Finance mobile app",
-  tagline:
-    "Increased user acquisition through a end-to-end redesign of the Xend Finance mobile app.",
   cover: {
     src: "/images/projects/xend/cover.png",
     alt: "Image showing the screens of the Xend app",
     width: 1903,
     height: 1052,
   },
-  cardCover: {
-    src: "/images/projects/xend/cover-card.png",
-    alt: "Xend Finance app on two phones showing account balance and send money flow",
-    width: 4841,
-    height: 4219,
-  },
   timeline: "Banking · Crypto · Savings",
   featured: true,
   order: 2,
-  related: ["dash", "iris"],
   website: "https://apps.apple.com/us/app/xend-finance-wallet/id1587050825",
   websiteLabel: "Download app",
   seo: {

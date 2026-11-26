@@ -148,4 +148,28 @@ export const playgroundTiles: PlaygroundTile[] = [
       height: 1824,
     },
   },
+  {
+    id: "account-details-profile-settings",
+    background: "#D5EAE8",
+    size: { width: 676, height: 456 },
+    wide: true,
+    image: {
+      src: "/images/playground/account-details-profile-settings.webp",
+      alt: "Mobile banking app mockup showing account details and profile settings side by side",
+      width: 2704,
+      height: 1824,
+    },
+  },
+  {
+    id: "stayward-hotel-booking",
+    background: "#E4DED1",
+    size: { width: 676, height: 456 },
+    wide: true,
+    image: {
+      src: "/images/playground/stayward-hotel-booking.webp",
+      alt: "Stayward hotel booking mockup showing Lisbon search results, filters, and nightly prices",
+      width: 2704,
+      height: 1824,
+    },
+  },
 ];

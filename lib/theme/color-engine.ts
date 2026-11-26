@@ -31,7 +31,6 @@ export type SolvedColorTokens = {
   border: string;
   accent: string;
   accentForeground: string;
-  heroGlow: string;
 };
 
 export type ContrastPair = {
@@ -142,22 +141,6 @@ export function solveLightness(options: {
   return toHex(makeOklch(best, chroma, hue));
 }
 
-function withAlpha(hex: string, alpha: number): string {
-  const raw = hex.replace("#", "");
-  const full =
-    raw.length === 3
-      ? raw
-          .split("")
-          .map((c) => c + c)
-          .join("")
-      : raw;
-  const r = Number.parseInt(full.slice(0, 2), 16);
-  const g = Number.parseInt(full.slice(2, 4), 16);
-  const b = Number.parseInt(full.slice(4, 6), 16);
-  const a = clamp(alpha, 0, 1);
-  return `rgba(${r}, ${g}, ${b}, ${a})`;
-}
-
 /**
  * Build a full semantic color set from hue/chroma/mode.
  * Every required pair is verified before return — throws if unverifiable.
@@ -255,7 +238,6 @@ export function solveThemeColors(input: ThemeSolveInput): SolvedColorTokens {
     border,
     accent,
     accentForeground,
-    heroGlow: withAlpha(foreground, isLight ? 0.06 : 0.08),
   };
 
   assertThemeAccessible(tokens);
@@ -307,7 +289,6 @@ export const SOLVED_TOKEN_CSS_VARS = {
   border: "--border",
   accent: "--accent",
   accentForeground: "--accent-foreground",
-  heroGlow: "--hero-glow",
 } as const satisfies Record<keyof SolvedColorTokens, string>;
 
 /**

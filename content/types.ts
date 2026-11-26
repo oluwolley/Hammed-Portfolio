@@ -11,27 +11,21 @@ export type SiteConfig = {
   /** Compact name used in the sticky header */
   shortName?: string;
   title: string;
-  /** Line shown under the role in the hero (e.g. visa / recognition) */
-  credential?: string;
   email: string;
   url: string;
   /** Short line for SEO / meta description */
   intro: string;
-  /** Hero positioning quote (displayed below name) */
-  quote: string[];
-  /** Circular portrait shown beside the title in the hero */
-  avatar?: ImageRef;
+  /** Portrait used in site metadata */
+  avatar: ImageRef;
   social: SocialLinks;
   resume: {
     href: string;
     label: string;
     /** Suggested filename when the browser downloads the PDF */
     downloadFileName?: string;
-    updatedAt?: string;
     /** When false, show email CTA instead of a broken PDF link */
     available?: boolean;
   };
-  nav: { label: string; href: string }[];
 };
 
 export type ImageRef = {
@@ -39,8 +33,6 @@ export type ImageRef = {
   alt: string;
   width?: number;
   height?: number;
-  /** Soft fill behind contain-fit covers on project cards */
-  cardBackground?: string;
 };
 
 export type CaseStudySectionKind =
@@ -87,18 +79,13 @@ export type Project = {
   title: string;
   role: string;
   impact: string;
-  /** Short line on homepage work cards (falls back to impact) */
-  tagline?: string;
   cover: ImageRef;
-  /** Optional homepage card image (falls back to cover) */
-  cardCover?: ImageRef;
   timeline?: string;
   featured: boolean;
   order: number;
   /** How case study media fills its frame. Default: contain */
   mediaFit?: "cover" | "contain";
   sections: CaseStudySection[];
-  related?: string[];
   /** Live product site. Omit to hide the case study website CTA. */
   website?: string;
   /** Button label for the website CTA. Default: Visit website */

@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLayoutEffect, useRef, useState } from "react";
 import { highlightedWork } from "@/content/home";
-import { getProject } from "@/content/projects";
 import { Panel, SectionLabel } from "@/components/home/Panel";
 import { cn } from "@/lib/utils";
 
@@ -41,8 +40,6 @@ export function HighlightedWork() {
         style={maxHeight === null ? undefined : { maxHeight }}
       >
         {highlightedWork.map((item, index) => {
-          const project = getProject(item.slug);
-          const cover = project?.cardCover ?? project?.cover;
           const href = `/projects/${item.slug}`;
 
           return (
@@ -60,23 +57,13 @@ export function HighlightedWork() {
                 className="group flex flex-col gap-3 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground"
               >
                 <div className="relative aspect-[17/9] w-full overflow-hidden rounded-lg border border-border">
-                  {item.thumb ? (
-                    <Image
-                      src={item.thumb.src}
-                      alt={item.thumb.alt}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                    />
-                  ) : cover ? (
-                    <Image
-                      src={cover.src}
-                      alt={cover.alt}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.02]"
-                    />
-                  ) : null}
+                  <Image
+                    src={item.thumb.src}
+                    alt={item.thumb.alt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
                 </div>
                 <div className="flex flex-col gap-1">
                   <p className="text-sm font-semibold text-foreground transition-colors group-hover:opacity-80">

@@ -6,14 +6,7 @@ export const domeProject: Project = {
   role: "Product Designer",
   impact:
     "How we created a scalable design system which reduces the design–development friction by 32%",
-  tagline: "Designed a scalable design system which reduces design–development friction",
   cover: {
-    src: "/images/projects/dome/cover-card.png",
-    alt: "Image showing the design system at Zome",
-    width: 1024,
-    height: 892,
-  },
-  cardCover: {
     src: "/images/projects/dome/cover-card.png",
     alt: "Image showing the design system at Zome",
     width: 1024,
@@ -23,7 +16,6 @@ export const domeProject: Project = {
   featured: false,
   order: 5,
   mediaFit: "cover",
-  related: ["iris", "xend-finance"],
   seo: {
     title: "DOME - Scalable Design System",
     description:

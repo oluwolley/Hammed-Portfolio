@@ -10,8 +10,7 @@ export type HighlightedWorkItem = {
   title: string;
   role: string;
   platform: string;
-  /** Finished homepage thumbnail (own background); fills the frame instead of the project cover */
-  thumb?: ImageRef;
+  thumb: ImageRef;
 };
 
 export type SideProject = {
@@ -38,8 +37,6 @@ export type CareerEvent = {
   company: string;
   role: string;
   period: string;
-  /** Year marker this card aligns under on the timeline */
-  year: string;
   logo?: ImageRef;
 };
 
@@ -67,7 +64,7 @@ export const homeAbout = {
     "Hey, I'm currently a UX Designer at Yorkshire Building Society. Previously at Dash, Xend, Youverify and GreatBrands",
   body: "I turn ideas into clear flows, prototype and intuitive product that make products easier to use. I also vibe code",
   portrait: {
-    src: "/images/home/profile.png",
+    src: "/images/home/profile.webp",
     alt: "Portrait of Hammed Shotola",
     width: 1024,
     height: 1024,
@@ -243,7 +240,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Yorkshire Building Society",
         role: "UX Designer",
         period: "2025 - 2026",
-        year: "2026",
         logo: {
           src: "/images/home/career/yorkshire.png",
           alt: "",
@@ -263,7 +259,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Freelance",
         role: "Product Designer",
         period: "2023 - 2025",
-        year: "2025",
       },
     ],
   },
@@ -277,7 +272,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Dash Finance",
         role: "Product Designer",
         period: "2022 - 2023",
-        year: "2023",
         logo: {
           src: "/images/home/career/dash.png",
           alt: "",
@@ -297,7 +291,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Xend Finance",
         role: "Product Designer",
         period: "2021 - 2022",
-        year: "2021",
         logo: {
           src: "/images/home/career/xend.png",
           alt: "",
@@ -310,7 +303,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Youverify",
         role: "Product Designer",
         period: "2021",
-        year: "2021",
         logo: {
           src: "/images/home/career/youverify-logo.png",
           alt: "",
@@ -330,7 +322,6 @@ export const careerColumns: CareerColumn[] = [
         company: "Great brands (BA Distribution)",
         role: "UI/UX Designer",
         period: "2019 - 2021",
-        year: "2019",
         logo: {
           src: "/images/home/career/greatbrands-logo.png",
           alt: "",
@@ -341,11 +332,6 @@ export const careerColumns: CareerColumn[] = [
     ],
   },
 ];
-
-/** @deprecated Prefer careerColumns — kept for any leftover imports */
-export const careerEvents: CareerEvent[] = careerColumns.flatMap(
-  (column) => column.events,
-);
 
 export const playgroundItems: PlaygroundItem[] = [
   {

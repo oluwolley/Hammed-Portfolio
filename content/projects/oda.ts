@@ -6,25 +6,16 @@ export const odaProject: Project = {
   role: "Founding Product Designer",
   impact:
     "How we drove revenue with an app that connects merchants with riders network",
-  tagline:
-    "Boosted merchant engagement by designing an app that enables peer-to-peer buying among merchants.",
   cover: {
     src: "/images/projects/oda/cover.png",
     alt: "ODA Merchant app screens showing sign in, home, order tracking, and category selection",
     width: 4124,
     height: 2044,
   },
-  cardCover: {
-    src: "/images/projects/oda/cover-card.png",
-    alt: "ODA Merchant app screens showing sign in, home, order tracking, and category selection",
-    width: 1199,
-    height: 614,
-  },
   timeline: "e-Commerce",
   featured: true,
   order: 4,
   mediaFit: "contain",
-  related: ["iris", "design-system"],
   website: "https://www.oda.com.ng/",
   disclaimer:
     "NB: To respect my non-disclosure agreement, certain confidential details and proprietary data have been anonymized or modified in this case study.",

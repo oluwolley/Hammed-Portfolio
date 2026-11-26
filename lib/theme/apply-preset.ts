@@ -1,7 +1,6 @@
 import {
   applySolvedColorTokens,
   clearSolvedColorTokens,
-  type SolvedColorTokens,
   type ThemeMode,
 } from "@/lib/theme/color-engine";
 import {
@@ -134,10 +133,3 @@ export function readPersistedThemePresetId(): string | null {
     return null;
   }
 }
-
-/** Swatch color for picker UI */
-export function presetSwatch(preset: ThemePreset): string {
-  return preset.swatch || preset.colors.light.accent;
-}
-
-export type { SolvedColorTokens, ThemePreset };
