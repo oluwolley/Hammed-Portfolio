@@ -152,16 +152,16 @@ export const sideProjects: SideProject[] = [
     },
   },
   {
-    id: "minimotion",
-    title: "Minimotion",
-    description: "Animate vectors, object and export as gif or MP4",
+    id: "wallpaper-studio",
+    title: "Wallpaper Studio",
+    description: "Create custom wallpapers to make your screens your own.",
     ctaLabel: "Explore Project",
-    href: "https://motion.hammedshotola.com/",
+    href: "https://wallpaper.hammedshotola.com/",
     icon: {
-      src: "/images/home/side-projects/minimotion.png",
+      src: "/images/home/side-projects/wallpaper-studio.svg",
       alt: "",
-      width: 72,
-      height: 72,
+      width: 64,
+      height: 64,
     },
   },
   {
