@@ -9,8 +9,9 @@ export type HighlightedWorkItem = {
   slug: string;
   title: string;
   role: string;
-  platform: string;
   thumb: ImageRef;
+  thumbBackground?: string;
+  thumbUnoptimized?: boolean;
 };
 
 export type SideProject = {
@@ -61,8 +62,8 @@ export type PlaygroundItem = {
 
 export const homeAbout = {
   headline:
-    "Hey, I'm currently a UX Designer at Yorkshire Building Society. Previously at Dash, Xend, Youverify and GreatBrands",
-  body: "I turn ideas into clear flows, prototype and intuitive product that make products easier to use. I also vibe code",
+    "Hey, I'm a Product Designer. Previously at Yorkshire Building Society, Dash Finance, Xend Finance, Youverify and GreatBrands",
+  body: "Curiosity led me to design. It still leads the way. I like to spend time understanding a problem, then explore different ways to solve it.",
   portrait: {
     src: "/images/home/profile.webp",
     alt: "Portrait of Hammed Shotola",
@@ -71,12 +72,12 @@ export const homeAbout = {
   } satisfies ImageRef,
   facts: [
     {
-      label: "Role",
-      body: "UX and Product Designer & Design Engineering. I love getting my hands dirty in Figma and bringing my designs to life with AI-assisted coding tools.",
+      label: "My Philosophy",
+      body: "I believe good design is about making the complex feel simple without compromising on the details that make an experience meaningful.\nI value clarity over complexity. Every element should have a reason to exist, and every interaction should contribute to a better experience.",
     },
     {
       label: "Focus",
-      body: "End-to-end Design, Product Thinking, User Research, Customer Retention.",
+      body: "End-to-end Design, Product Thinking, User Research, Interaction design, post-development evaluation",
     },
     {
       label: "Stack",
@@ -88,50 +89,54 @@ export const homeAbout = {
 export const highlightedWork: HighlightedWorkItem[] = [
   {
     slug: "dash",
-    title: "DasH Finance Mobile APP",
+    title: "Dash Finance",
     role: "Research | Product Design",
-    platform: "Mobile APP",
+    thumbBackground: "#F69E9F",
+    thumbUnoptimized: true,
     thumb: {
-      src: "/images/home/work/dash.png",
-      alt: "Dash app send money and home balance screens on two phones",
-      width: 834,
-      height: 440,
+      src: "/images/home/work/dash-frame-14.webp",
+      alt: "Two Dash Finance screens showing the send-money flow and the home balance",
+      width: 1668,
+      height: 883,
     },
   },
   {
     slug: "xend-finance",
     title: "Xend Finance",
     role: "Product Design",
-    platform: "Mobile APP",
+    thumbBackground: "#7890F8",
+    thumbUnoptimized: true,
     thumb: {
-      src: "/images/home/work/xend.png",
-      alt: "Xend Finance app home and send money screens on two phones",
-      width: 834,
-      height: 440,
+      src: "/images/home/work/xend-frame-54.webp",
+      alt: "Two Xend Finance app screens showing the home balance and send-money flow",
+      width: 1668,
+      height: 883,
     },
   },
   {
     slug: "iris",
-    title: "IRIS Dashboard",
-    role: "Product Design",
-    platform: "Web APP",
+    title: "Iris",
+    role: "UX Design, UI Design",
+    thumbBackground: "#D3C2E5",
+    thumbUnoptimized: true,
     thumb: {
-      src: "/images/home/work/iris.png",
-      alt: "IRIS dashboard overview screen on a desktop monitor",
-      width: 834,
-      height: 440,
+      src: "/images/home/work/iris-frame-55.webp",
+      alt: "IRIS customer support chat interface shown on a desktop monitor",
+      width: 1668,
+      height: 883,
     },
   },
   {
     slug: "oda-merchant",
     title: "ODA",
-    role: "Product Design",
-    platform: "Mobile APP",
+    role: "UI/UX Design, End-to-end Design",
+    thumbBackground: "#E6FFE3",
+    thumbUnoptimized: true,
     thumb: {
-      src: "/images/home/work/oda.png",
+      src: "/images/home/work/oda-frame-56.webp",
       alt: "ODA merchant app home and product list screens on two phones",
-      width: 3732,
-      height: 4096,
+      width: 1668,
+      height: 883,
     },
   },
 ];

@@ -36,7 +36,7 @@ export function HighlightedWork() {
       <ul
         ref={listRef}
         /* Extends into the panel's right padding so the scroll bar sits at the panel edge, not over the cards */
-        className="relative -mr-5 flex snap-y snap-mandatory flex-col overflow-y-auto pr-5 sm:-mr-6 sm:pr-6"
+        className="relative -mr-5 flex snap-y snap-mandatory flex-col overflow-y-auto pr-5 [scrollbar-width:thin] sm:-mr-6 sm:pr-6"
         style={maxHeight === null ? undefined : { maxHeight }}
       >
         {highlightedWork.map((item, index) => {
@@ -56,25 +56,28 @@ export function HighlightedWork() {
                 href={href}
                 className="group flex flex-col gap-3 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground"
               >
-                <div className="relative aspect-[17/9] w-full overflow-hidden rounded-lg border border-border">
+                <div
+                  className="relative aspect-[17/9] w-full overflow-hidden rounded-lg border border-border"
+                  style={{ backgroundColor: item.thumbBackground }}
+                >
                   <Image
                     src={item.thumb.src}
                     alt={item.thumb.alt}
                     fill
-                    sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    unoptimized={item.thumbUnoptimized}
+                    sizes="(min-width: 1440px) 400px, (min-width: 1024px) calc((100vw - 96px) / 3 - 48px), (min-width: 640px) calc(100vw - 96px), calc(100vw - 72px)"
+                    quality={item.thumbBackground ? 90 : undefined}
+                    className={cn(
+                      "transition-transform duration-300 group-hover:scale-[1.02]",
+                      item.thumbBackground ? "object-contain" : "object-cover",
+                    )}
                   />
                 </div>
                 <div className="flex flex-col gap-1">
                   <p className="text-sm font-semibold text-foreground transition-colors group-hover:opacity-80">
                     {item.title}
                   </p>
-                  <div className="flex items-start justify-between gap-2 text-[11px]">
-                    <p className="text-muted-foreground">Role: {item.role}</p>
-                    <p className="shrink-0 text-right font-semibold text-foreground/80">
-                      {item.platform}
-                    </p>
-                  </div>
+                  <p className="text-[11px] text-muted-foreground">Role: {item.role}</p>
                 </div>
               </Link>
             </li>

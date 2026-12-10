@@ -31,6 +31,8 @@ export type SiteConfig = {
 export type ImageRef = {
   src: string;
   alt: string;
+  caption?: string;
+  showBorder?: boolean;
   width?: number;
   height?: number;
 };
@@ -80,6 +82,7 @@ export type Project = {
   role: string;
   impact: string;
   cover: ImageRef;
+  coverUnoptimized?: boolean;
   timeline?: string;
   featured: boolean;
   order: number;

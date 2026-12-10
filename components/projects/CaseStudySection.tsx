@@ -56,7 +56,7 @@ export function CaseStudySectionBlock({
         </h2>
 
         {blocks.length > 0 ? (
-          <div className="mt-6 max-w-3xl space-y-4 font-serif text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <div className="mt-6 max-w-3xl space-y-4 font-sans text-base leading-relaxed text-muted-foreground sm:text-lg">
             {blocks.map((block, i) =>
               block.type === "paragraph" ? (
                 <p key={i}>{block.text}</p>

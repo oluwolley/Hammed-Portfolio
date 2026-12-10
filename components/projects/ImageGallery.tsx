@@ -180,6 +180,7 @@ export function ImageGallery({
                   "motion-reduce:transition-none",
                   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground",
                   fillCover && "relative aspect-[16/10]",
+                  img.showBorder && "border border-muted-foreground/60",
                 )}
                 onClick={() => setLightboxIndex(i)}
               >
@@ -204,6 +205,11 @@ export function ImageGallery({
                 )}
                 <span className="sr-only">Open image: {img.alt}</span>
               </button>
+              {img.caption ? (
+                <p className="mt-3 text-center text-sm font-medium text-foreground">
+                  {img.caption}
+                </p>
+              ) : null}
             </li>
           );
         })}

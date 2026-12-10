@@ -7,11 +7,12 @@ export const dashProject: Project = {
   impact:
     "How we expanded Dash's product offering in a new market by designing a product that fosters engagement.",
   cover: {
-    src: "/images/projects/dash/cover.png",
-    alt: "Image showing the fully designed interface of the Dash app",
-    width: 2000,
-    height: 1133,
+    src: "/images/projects/dash/cover-frame-57-v4.webp",
+    alt: "Four Dash app screens showing sending money, choosing a transfer method, the home balance, and tracking a transfer",
+    width: 2400,
+    height: 1200,
   },
+  coverUnoptimized: true,
   timeline: "Fintech · Bank · Remittance",
   featured: true,
   order: 1,
@@ -86,16 +87,10 @@ export const dashProject: Project = {
         "Frictionless onboarding that is compliant with AML and KYC policy\n\nTo make onboarding easy and smooth while staying compliant with AML and KYC rules, we needed to balance business needs with a good user experience. I designed a simplified process that uses a third-party API to verify users, which cuts down the number of steps they need to take.",
       images: [
         {
-          src: "/images/projects/dash/onboarding-1.png",
-          alt: "Image showing the onboarding screens of the Dash app",
-          width: 1540,
-          height: 858,
-        },
-        {
-          src: "/images/projects/dash/onboarding-2.png",
-          alt: "Image showing the onboarding screens of the Dash app",
-          width: 1533,
-          height: 857,
+          src: "/images/projects/dash/onboarding-frame-58-v2.webp",
+          alt: "Six Dash app screens showing sign-in, verification, terms, and the home screen",
+          width: 1920,
+          height: 2118,
         },
       ],
     },
@@ -107,16 +102,10 @@ export const dashProject: Project = {
         "Designing for trust means clearly showing users the exchange rates and any extra fees at each step, without making it too complicated. I also redesigned the currency conversion process to make it easier for users to convert money from one currency to another.",
       images: [
         {
-          src: "/images/projects/dash/send-1.png",
-          alt: "Image showing the send money screens of the Dash app",
-          width: 1544,
-          height: 852,
-        },
-        {
-          src: "/images/projects/dash/send-2.png",
-          alt: "Image showing the send money screens of the Dash app",
-          width: 1524,
-          height: 827,
+          src: "/images/projects/dash/send-frame-60.webp",
+          alt: "Six Dash screens showing the send-money flow from the home screen to transfer processing",
+          width: 1920,
+          height: 2118,
         },
       ],
     },

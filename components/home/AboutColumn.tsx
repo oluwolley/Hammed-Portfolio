@@ -68,9 +68,11 @@ export function AboutColumn() {
             <p className="text-[10px] font-bold uppercase tracking-wide text-foreground">
               {fact.label}
             </p>
-            <p className="text-[13px] leading-[1.5] text-muted-foreground">
-              {fact.body}
-            </p>
+            {fact.body.split("\n").map((paragraph) => (
+              <p key={paragraph} className="text-[13px] leading-[1.5] text-muted-foreground">
+                {paragraph}
+              </p>
+            ))}
           </div>
         ))}
       </div>

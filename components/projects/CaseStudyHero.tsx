@@ -37,6 +37,7 @@ export function CaseStudyHero({ project }: CaseStudyHeroProps) {
             className="object-contain object-center p-4 sm:p-6 md:p-8"
             priority
             fetchPriority="high"
+            unoptimized={project.coverUnoptimized}
             sizes="(max-width: 1280px) 100vw, 1024px"
           />
         ) : (
@@ -47,6 +48,7 @@ export function CaseStudyHero({ project }: CaseStudyHeroProps) {
             height={height}
             className="mx-auto h-auto w-full object-contain"
             priority
+            unoptimized={project.coverUnoptimized}
             quality={90}
             sizes="(max-width: 1280px) 100vw, 1024px"
           />
