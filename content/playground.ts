@@ -172,4 +172,17 @@ export const playgroundTiles: PlaygroundTile[] = [
       height: 1824,
     },
   },
+  {
+    id: "petal-index",
+    background: "#D6E3BE",
+    size: { width: 676, height: 456 },
+    wide: true,
+    image: {
+      src: "/images/playground/petal-index.webp",
+      alt: "Petal Index on a laptop, with a moving lens revealing poppy textures in the Living Colour headline",
+      width: 1352,
+      height: 912,
+    },
+    video: "/videos/playground/petal-index.mp4",
+  },
 ];
