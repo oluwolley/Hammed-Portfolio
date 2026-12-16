@@ -197,4 +197,16 @@ export const playgroundTiles: PlaygroundTile[] = [
     },
     video: "/videos/playground/dayrate-send.mp4",
   },
+  {
+    id: "weekend-away",
+    background: "#F9F7F4",
+    size: TALL,
+    image: {
+      src: "/images/playground/weekend-away.jpg",
+      alt: "Weekend Away on a phone, cycling through travel cards for Lisbon, Lake Como and Marrakech",
+      width: 652,
+      height: 912,
+    },
+    video: "/videos/playground/weekend-away.mp4",
+  },
 ];
