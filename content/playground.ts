@@ -185,4 +185,16 @@ export const playgroundTiles: PlaygroundTile[] = [
     },
     video: "/videos/playground/petal-index.mp4",
   },
+  {
+    id: "dayrate-send",
+    background: "#EFEFEF",
+    size: TALL,
+    image: {
+      src: "/images/playground/dayrate-send.jpg",
+      alt: "Dayrate payment animation showing a freelancer entering £183.00 to pay a collaborator for a cover illustration",
+      width: 652,
+      height: 912,
+    },
+    video: "/videos/playground/dayrate-send.mp4",
+  },
 ];
