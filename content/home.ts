@@ -170,10 +170,11 @@ export const sideProjects: SideProject[] = [
     },
   },
   {
-    id: "clipstack",
-    title: "Clipstack",
+    id: "reclip",
+    title: "Reclip",
     description: "Never lose everything you copy, Copy and paste anywhere",
     ctaLabel: "Download on Mac",
+    href: "https://reclip.hammedshotola.com",
     icon: {
       src: "/images/home/side-projects/clipstack.png",
       alt: "",
