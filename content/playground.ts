@@ -209,4 +209,16 @@ export const playgroundTiles: PlaygroundTile[] = [
     },
     video: "/videos/playground/weekend-away.mp4",
   },
+  {
+    id: "keepsake",
+    background: "#EADFD1",
+    size: TALL,
+    image: {
+      src: "/images/playground/keepsake.jpg",
+      alt: "Keepsake photobook preview with five travel photos fanning out around a Paris sunset",
+      width: 652,
+      height: 912,
+    },
+    video: "/videos/playground/keepsake.mp4",
+  },
 ];
