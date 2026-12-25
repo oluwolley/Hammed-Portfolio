@@ -25,6 +25,118 @@ function link(item, overlay) {
   return a;
 }
 
+// The real slide stays underneath this temporary, non-interactive sheet.
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let finishTurn = () => {};
+reduceMotion.addEventListener('change', () => finishTurn());
+
+function prepareTurn(backwards) {
+  finishTurn();
+  if (!current || reduceMotion.matches || !art.complete || !art.naturalWidth) return;
+  const layer = document.createElement('canvas');
+  layer.className = 'page-turn';
+  layer.setAttribute('aria-hidden', 'true');
+  const snapshot = document.createElement('canvas');
+  const width = Math.min(1920, Math.ceil(slide.clientWidth * devicePixelRatio));
+  if (!width) return;
+  layer.width = snapshot.width = width;
+  layer.height = snapshot.height = Math.round(width * 113 / 160);
+  const ctx = layer.getContext('2d'), previous = snapshot.getContext('2d');
+  if (!ctx || !previous) return;
+  previous.imageSmoothingQuality = 'high';
+  ctx.imageSmoothingQuality = 'medium';
+  previous.drawImage(art, 0, 0, width, layer.height);
+  ctx.drawImage(snapshot, 0, 0);
+  slide.append(layer);
+
+  let id, firstFrame;
+  const done = () => {
+    cancelAnimationFrame(id);
+    layer.remove();
+    if (finishTurn === done) finishTurn = () => {};
+  };
+  finishTurn = done;
+  function draw(time) {
+    if (firstFrame === undefined) firstFrame = time;
+    const t = Math.min(1, (time - firstFrame) / 720);
+    if (t === 1) return done();
+    const progress = t * t * (3 - 2 * t);
+    ctx.clearRect(0, 0, width, layer.height);
+    if (backwards) ctx.drawImage(snapshot, 0, 0);
+    paintLeaf(ctx, backwards ? art : snapshot, backwards ? 1 - progress : progress);
+    id = requestAnimationFrame(draw);
+  }
+
+  // Keep the current sheet visible until the incoming image can be painted.
+  return () => art.decode().then(() => {
+    if (layer.isConnected) id = requestAnimationFrame(draw);
+  }, done);
+}
+
+function paintLeaf(ctx, image, progress) {
+  const w = ctx.canvas.width, h = ctx.canvas.height;
+  const lift = Math.sin(progress * Math.PI);
+  const tilt = 0.24 * (1 - progress);
+  const x = (1 - progress) * w + tilt * h * (1 - progress);
+  const angle = Math.atan(tilt);
+  const curl = w * (0.022 + 0.105 * lift);
+
+  // Work perpendicular to the tilted crease. The bottom corner lifts first.
+  ctx.save();
+  ctx.translate(x, 0);
+  ctx.rotate(angle);
+  function shade(start, end, stops) {
+    const gradient = ctx.createLinearGradient(start, 0, end, 0);
+    for (const [offset, color] of stops) gradient.addColorStop(offset, color);
+    ctx.fillStyle = gradient;
+    ctx.fillRect(start, -h, end - start, h * 3);
+  }
+  function sheet(back) {
+    ctx.save();
+    if (back) ctx.scale(-0.78, 1);
+    ctx.rotate(-angle);
+    ctx.translate(-x, 0);
+    if (back) {
+      ctx.fillStyle = '#f7f6f0';
+      ctx.fillRect(0, 0, w, h);
+      ctx.globalAlpha = 0.065;
+    }
+    ctx.drawImage(image, 0, 0, w, h);
+    ctx.restore();
+  }
+
+  // Shadow on the exposed page, then the printed face left of the fold.
+  ctx.globalAlpha = Math.min(1, lift * 6);
+  shade(0, curl * 1.6, [[0,'#0a0c0bb0'],[0.18,'#0a0c0b68'],[0.54,'#0a0c0b22'],[1,'#0a0c0b00']]);
+  ctx.globalAlpha = 1;
+  ctx.beginPath();
+  ctx.rect(-2*w, -h, 2*w, 3*h);
+  ctx.clip();
+  sheet(false);
+
+  // Reflect the lifted portion. Its free edge throws a narrower shadow
+  // over the artwork, while the curved spine catches the light.
+  ctx.save();
+  ctx.scale(-0.78, 1);
+  ctx.rotate(-angle);
+  ctx.translate(-x, 0);
+  ctx.beginPath();
+  ctx.rect(0, 0, w, h);
+  ctx.restore();
+  ctx.save();
+  ctx.shadowColor = 'rgba(0,0,0,0.42)';
+  ctx.shadowBlur = curl * 0.35;
+  ctx.shadowOffsetX = -curl * 0.09;
+  ctx.fillStyle = '#e9e8e4';
+  ctx.fill();
+  ctx.restore();
+  ctx.clip();
+  sheet(true);
+  shade(-curl*2.6, 0, [[0,'#29292300'],[0.42,'#29292312'],[0.72,'#ffffff66'],
+    [0.84,'#ffffffdb'],[0.94,'#77756e44'],[1,'#1919128c']]);
+  ctx.restore();
+}
+
 function render() {
   const hash = Number(location.hash.slice(1));
   const n = Number.isInteger(hash) && hash >= 1 && hash <= pages.length ? hash : 1;
@@ -32,6 +144,7 @@ function render() {
   if (dialog.open) dialog.close();
   const page = pages[n - 1];
   const title = 'Page ' + n + ' of ' + pages.length + ' · ' + page.title;
+  const turn = prepareTurn(n < current);
   current = n;
   document.title = page.title + ' · Wren Kitchens · Hammed Shotola';
   byId('number').textContent = String(n).padStart(2,'0');
@@ -54,9 +167,7 @@ function render() {
     t.textContent = s;
     return t;
   }), ...page.links.map(i=>link(i,false)));
-  slide.classList.remove('turn');
-  void slide.offsetWidth;
-  slide.classList.add('turn');
+  turn?.();
   window.scrollTo(0,0);
   for (const key of cache.keys()) if (Math.abs(key - n) > 1) cache.delete(key);
   for (const k of [n+1,n-1]) {
@@ -98,6 +209,7 @@ function resizeZoom(newScale) {
   viewport.scrollTop = y*viewport.scrollHeight-viewport.clientHeight/2;
 }
 function zoom() {
+  finishTurn();
   const image = art.cloneNode(false);
   image.removeAttribute('id');
   zoomPage.replaceChildren(image,...pages[current-1].links.map(i=>link(i,true)));
