@@ -13,6 +13,10 @@ const nextConfig = {
   async rewrites() {
     return [
       {
+        source: "/Wren-casestudy",
+        destination: "/Wren-casestudy/index.html",
+      },
+      {
         source: "/Wren-Redesign",
         destination: "/Wren-Redesign/index.html",
       },
