@@ -1,0 +1,71 @@
+:root {
+  /* Palette */
+  --wren-home-palette-green: #26a85d;
+  --wren-home-palette-pine: #1d864a;
+  --wren-home-palette-teal: #00211f;
+  --wren-home-palette-evergreen: #00403d;
+  --wren-home-palette-ink: #0f0f0f;
+  --wren-home-palette-charcoal: #444444;
+  --wren-home-palette-white: #ffffff;
+  --wren-home-palette-mist: #f0f6f6;
+  --wren-home-palette-fog: #f0f0f0;
+  --wren-home-palette-silver: #c0c0c0;
+  --wren-home-palette-review: #00865d;
+  --wren-home-palette-sale: #c81d1d;
+
+  /* Colour roles */
+  --wren-home-brand-green: var(--wren-home-palette-green);
+  --wren-home-action-primary: var(--wren-home-palette-pine);
+  --wren-home-action-secondary: var(--wren-home-palette-charcoal);
+  --wren-home-text-link: var(--wren-home-palette-evergreen);
+  --wren-home-text-heading: var(--wren-home-palette-ink);
+  --wren-home-text-body: var(--wren-home-palette-charcoal);
+  --wren-home-text-inverse: var(--wren-home-palette-white);
+  --wren-home-text-on-green: var(--wren-home-palette-teal);
+  --wren-home-surface-page: var(--wren-home-palette-white);
+  --wren-home-surface-tint: var(--wren-home-palette-mist);
+  --wren-home-surface-muted: var(--wren-home-palette-fog);
+  --wren-home-surface-deep: var(--wren-home-palette-teal);
+  --wren-home-border-divider: var(--wren-home-palette-silver);
+  --wren-home-border-control: var(--wren-home-palette-charcoal);
+  --wren-home-border-focus: var(--wren-home-palette-teal);
+  --wren-home-review-rating: var(--wren-home-palette-review);
+  --wren-home-sale: var(--wren-home-palette-sale);
+
+  /* Kitchen finishes */
+  --wren-home-finish-white: #f1f1f1;
+  --wren-home-finish-grey: #b0b2b1;
+  --wren-home-finish-blue: #919ebb;
+  --wren-home-finish-green: #8d9f8a;
+  --wren-home-finish-cream: #decfb5;
+  --wren-home-finish-black: #131313;
+
+  /* Layout */
+  --wren-home-space-4: 4px;
+  --wren-home-space-8: 8px;
+  --wren-home-space-16: 16px;
+  --wren-home-space-24: 24px;
+  --wren-home-space-32: 32px;
+  --wren-home-space-40: 40px;
+  --wren-home-space-64: 64px;
+  --wren-home-radius-4: 4px;
+  --wren-home-radius-8: 8px;
+  --wren-home-radius-16: 16px;
+  --wren-home-radius-100: 100px;
+
+  --wren-home-content: 1630px;
+  --wren-home-gutter: 24px;
+  --wren-home-margin: 145px;
+  --wren-home-shadow-search: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --wren-home-shadow-booking:
+    0 18px 29px rgba(0, 0, 0, 0.05),
+    0 7.52px 12.116px rgba(0, 0, 0, 0.04),
+    0 4.021px 6.478px rgba(0, 0, 0, 0.03),
+    0 2.254px 3.631px rgba(0, 0, 0, 0.03),
+    0 1.197px 1.929px rgba(0, 0, 0, 0.02),
+    0 0.498px 0.803px rgba(0, 0, 0, 0.01);
+
+  --font-display: "Montserrat", sans-serif;
+  --font-body: "Karla", sans-serif;
+  --tracking: -0.02em;
+}

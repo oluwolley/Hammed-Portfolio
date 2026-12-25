@@ -10,6 +10,14 @@ const nextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: "/Wren-Redesign",
+        destination: "/Wren-Redesign/index.html",
+      },
+    ];
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     // Keep srcset candidates modest — oversized sources were crashing Mobile Safari

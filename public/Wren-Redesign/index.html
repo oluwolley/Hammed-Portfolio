@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="/Wren-Redesign/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wren Kitchens · Made for Living</title>
+    <meta
+      name="description"
+      content="Fitted kitchens, bedrooms and living spaces from Wren. Explore styles, book a free measure and compare prices."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css?v=3" />
+    <link rel="stylesheet" href="css/styles.css?v=25" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="sale-countdown" role="timer" aria-live="off" aria-label="Winter Sale starts in">
+        <div class="sale-countdown-inner">
+          <div class="sale-countdown-copy">
+            <span class="material-symbols-rounded" aria-hidden="true">schedule</span>
+            <p>Winter Sale starts in</p>
+          </div>
+          <div class="sale-countdown-time" aria-hidden="true">
+            <div class="sale-unit">
+              <span class="sale-value" id="sale-days">01</span>
+              <span class="sale-label">day</span>
+            </div>
+            <span class="sale-sep"><span></span><span></span></span>
+            <div class="sale-unit">
+              <span class="sale-value" id="sale-hours">07</span>
+              <span class="sale-label">hrs</span>
+            </div>
+            <span class="sale-sep"><span></span><span></span></span>
+            <div class="sale-unit">
+              <span class="sale-value" id="sale-mins">48</span>
+              <span class="sale-label">mins</span>
+            </div>
+            <span class="sale-sep"><span></span><span></span></span>
+            <div class="sale-unit">
+              <span class="sale-value" id="sale-secs">49</span>
+              <span class="sale-label">secs</span>
+            </div>
+          </div>
+          <a class="sale-countdown-cta" href="#hero">
+            View all offers
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+      <div class="header-top">
+        <div class="header-top-inner">
+          <a class="logo" href="#main" aria-label="Wren, Made for Living">
+            <img src="assets/logo.png" alt="Wren Made for Living" />
+          </a>
+          <form class="search" role="search">
+            <label class="skip-link" for="site-search">Search</label>
+            <input
+              id="site-search"
+              type="search"
+              placeholder="What can we help you find today?"
+            />
+            <button type="submit" aria-label="Search">
+              <span class="material-symbols-rounded">search</span>
+            </button>
+          </form>
+          <nav class="utility-nav" aria-label="Customer shortcuts">
+            <a class="utility-link" href="#measure">
+              <span class="material-symbols-rounded">straighten</span>
+              Book Free Measure
+            </a>
+            <a class="utility-link" href="#brochure">
+              <span class="material-symbols-rounded">menu_book</span>
+              Free Brochure
+            </a>
+            <a class="utility-link" href="#showrooms">
+              <span class="material-symbols-rounded">location_on</span>
+              Showrooms
+            </a>
+            <a class="utility-link" href="#account">
+              <span class="material-symbols-rounded">person</span>
+              My Account
+            </a>
+            <a class="utility-link" href="#wishlist">
+              <span class="material-symbols-rounded">favorite</span>
+              Wishlist
+            </a>
+          </nav>
+          <button class="menu-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="material-symbols-rounded">menu</span>
+            <span class="skip-link">Menu</span>
+          </button>
+        </div>
+      </div>
+      <div class="header-nav">
+        <div class="header-nav-inner">
+          <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+            <div class="nav-item">
+              <button class="nav-link" type="button" aria-expanded="false" data-menu="kitchens-menu">
+                Kitchens <span class="material-symbols-rounded">expand_more</span>
+              </button>
+              <div class="mega-menu" id="kitchens-menu" hidden>
+                <div class="mega-inner">
+                  <div class="mega-head">
+                    <div class="mega-title">
+                      <h2>Kitchens</h2>
+                      <a class="text-link" href="#explorer"><span>View all kitchens</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+                    </div>
+                    <div class="mega-links">
+                      <a href="#explorer">Utility rooms</a>
+                      <a href="#gallery">Real kitchens</a>
+                      <a href="#hero">Kitchen offers</a>
+                      <a href="#compare">Finance</a>
+                    </div>
+                  </div>
+                  <div class="mega-grid">
+                    <div class="mega-col">
+                      <h3>Choose a style</h3>
+                      <div class="choice-grid">
+                        <a class="choice" href="#explorer"><img src="assets/style-shaker.jpg" alt="" />Shaker</a>
+                        <a class="choice" href="#explorer"><img src="assets/style-modern.jpg" alt="" />Modern</a>
+                        <a class="choice" href="#explorer"><img src="assets/style-traditional.jpg" alt="" />Traditional</a>
+                        <a class="choice" href="#explorer"><img src="assets/style-inframe.jpg" alt="" />In-frame</a>
+                      </div>
+                    </div>
+                    <div class="mega-col">
+                      <h3>Choose a colour</h3>
+                      <div class="swatch-grid">
+                        <span class="swatch-option"><i class="swatch" style="background:#f1f1f1"></i>White</span>
+                        <span class="swatch-option"><i class="swatch" style="background:#131313"></i>Black</span>
+                        <span class="swatch-option"><i class="swatch" style="background:#b0b2b1"></i>Grey</span>
+                        <span class="swatch-option"><i class="swatch" style="background:#decfb5"></i>Cream</span>
+                        <span class="swatch-option"><i class="swatch" style="background:#919ebb"></i>Blue</span>
+                        <span class="swatch-option"><i class="swatch" style="background:#8d9f8a"></i>Green</span>
+                      </div>
+                    </div>
+                    <div class="mega-col">
+                      <h3>Kitchen makeover &amp; renovation</h3>
+                      <a class="mega-story" href="#gallery"><img src="assets/gallery-sam.jpg" alt="" /><span><strong>Sam's kitchen</strong>Shaker Chelsea Ermine</span><span class="material-symbols-rounded">chevron_right</span></a>
+                      <a class="mega-story" href="#gallery"><img src="assets/gallery-stephen.jpg" alt="" /><span><strong>Stephen's kitchen</strong>Shaker Classic</span><span class="material-symbols-rounded">chevron_right</span></a>
+                      <a class="mega-story" href="#gallery"><img src="assets/gallery-jane.jpg" alt="" /><span><strong>Jane's kitchen</strong>Contour</span><span class="material-symbols-rounded">chevron_right</span></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="mega-foot">
+                  <a href="#main">All accessories &amp; appliances <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Worktops <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Sinks <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Taps <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Handles <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Flooring <span class="material-symbols-rounded">arrow_forward</span></a>
+                  <a href="#main">Appliances <span class="material-symbols-rounded">arrow_forward</span></a>
+                </div>
+              </div>
+            </div>
+            <a class="nav-link" href="#explorer">Bedrooms <span class="material-symbols-rounded">expand_more</span></a>
+            <a class="nav-link" href="#explorer">Home Offices</a>
+            <a class="nav-link" href="#explorer">Media Walls</a>
+            <a class="nav-link" href="#explorer">Living Spaces <span class="material-symbols-rounded">expand_more</span></a>
+            <a class="nav-link" href="#compare">Pricing <span class="material-symbols-rounded">expand_more</span></a>
+            <a class="nav-link" href="#design">3D Planner <span class="material-symbols-rounded">expand_more</span></a>
+            <a class="nav-link" href="#gallery">Inspiration & Guides <span class="material-symbols-rounded">expand_more</span></a>
+            <a class="nav-link" href="#hero">Sale <span class="material-symbols-rounded">expand_more</span></a>
+          </nav>
+          <a class="btn btn-booking" href="#measure">
+            <span class="material-symbols-rounded">calendar_month</span>
+            Book FREE appointment
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="wrap">
+          <article class="hero-card">
+            <div class="hero-copy">
+              <p class="eyebrow" id="hero-eyebrow">WREN WINTER SALE</p>
+              <h1 class="hero-title" id="hero-title">Fitted kitchens</h1>
+              <p id="hero-text">Save up to 60% on selected units with our multi-buy offer. Explore styles, colours and finishes.</p>
+              <div class="hero-actions">
+                <a class="btn btn-light" href="#explorer" id="hero-cta">Explore kitchens <span class="material-symbols-rounded">arrow_forward</span></a>
+                <a class="text-link" href="#compare">View sale terms</a>
+              </div>
+              <div class="hero-controls">
+                <button class="icon-btn" type="button" id="hero-prev" aria-label="Previous offer">
+                  <span class="material-symbols-rounded">arrow_back</span>
+                </button>
+                <button class="icon-btn" type="button" id="hero-next" aria-label="Next offer">
+                  <span class="material-symbols-rounded">arrow_forward</span>
+                </button>
+                <span class="hero-count" id="hero-count">1 of 6</span>
+              </div>
+            </div>
+            <div class="hero-photo">
+              <img id="hero-image" src="assets/hero-fitted-kitchens.jpg" alt="Fitted kitchen with navy cabinets and a farmhouse sink" />
+            </div>
+          </article>
+
+          <div class="offer-rail" role="tablist" aria-label="Featured offers">
+            <button class="offer-chip" type="button" role="tab" aria-selected="true" data-offer="0">
+              <img src="assets/hero-fitted-kitchens.jpg" alt="" />
+              <span>Fitted kitchens</span>
+            </button>
+            <button class="offer-chip" type="button" role="tab" aria-selected="false" data-offer="1">
+              <img src="assets/offer-bedrooms.jpg" alt="" />
+              <span>Fitted bedrooms</span>
+            </button>
+            <button class="offer-chip" type="button" role="tab" aria-selected="false" data-offer="2">
+              <img src="assets/offer-measure.jpg" alt="" />
+              <span>Free home measure</span>
+            </button>
+            <button class="offer-chip" type="button" role="tab" aria-selected="false" data-offer="3">
+              <img src="assets/offer-taps.png" alt="" />
+              <span>Instant hot water taps</span>
+            </button>
+            <button class="offer-chip" type="button" role="tab" aria-selected="false" data-offer="4">
+              <img src="assets/offer-appliances.png" alt="" />
+              <span>Appliance price match</span>
+            </button>
+            <button class="offer-chip" type="button" role="tab" aria-selected="false" data-offer="5">
+              <img src="assets/offer-offices.jpg" alt="" />
+              <span>Home offices</span>
+            </button>
+          </div>
+
+          <div class="more-rooms-row" hidden>
+            <strong>More rooms</strong>
+            <span>Media walls</span>
+            <span>Under stairs</span>
+            <span>Home bars</span>
+            <span>Alcoves</span>
+            <span>Bookshelves</span>
+            <span>Utility rooms</span>
+            <span>Boot rooms</span>
+            <span>Games rooms</span>
+            <span>Playrooms</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="explorer" aria-labelledby="explorer-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title" id="explorer-heading">Find your perfect match</h2>
+          </div>
+          <div class="room-tabs" role="tablist" aria-label="Rooms">
+            <button class="room-tab" type="button" role="tab" aria-selected="true" data-room="kitchen"><span class="material-symbols-rounded">check</span> Kitchen</button>
+            <button class="room-tab" type="button" role="tab" aria-selected="false" data-room="bedroom">Bedroom</button>
+            <button class="room-tab" type="button" role="tab" aria-selected="false" data-room="living">Living</button>
+          </div>
+          <div class="explorer">
+            <div>
+              <div class="category-list" id="category-list" role="tablist" aria-label="Choose a category"></div>
+            </div>
+            <div class="preview">
+              <img id="preview-image" src="assets/style-shaker.jpg" alt="White shaker kitchen" />
+              <button class="finish-pill" type="button" id="finish-toggle" aria-expanded="false">
+                <i class="finish-dot" id="finish-dot" style="background:#f1f1f1"></i>
+                <strong id="finish-name">White</strong>
+                <span class="material-symbols-rounded">expand_more</span>
+              </button>
+              <div class="finish-menu" id="finish-menu"></div>
+            </div>
+            <div class="explorer-copy">
+              <p class="kicker" id="collection-kicker">KITCHEN COLLECTION</p>
+              <h3 class="explorer-title" id="category-title">Shaker kitchens</h3>
+              <p id="category-text">Framed doors and simple details for a timeless look.</p>
+              <a class="btn btn-secondary" href="#explorer" id="category-cta">Explore shaker kitchens</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-heading">
+        <div class="wrap">
+          <h2 class="feature-title" id="services-heading">We take care of everything</h2>
+          <p class="section-lead">From your first ideas to the final fitting, our experts are here to help.</p>
+          <div class="steps">
+            <article class="step-card" id="brochure">
+              <div class="step-label"><span class="step-num">1</span><strong>Browse</strong><span class="step-connector" aria-hidden="true"></span><span class="material-symbols-rounded step-next" aria-hidden="true">arrow_forward</span></div>
+              <div class="step-body">
+                <img src="assets/service-browse.jpg?v=3" alt="Customer browsing a Wren kitchens brochure" />
+                <p>Explore kitchen styles, colours and finishes in our free brochure.</p>
+                <a class="text-link" href="#brochure"><span>Request a free brochure</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+              </div>
+            </article>
+            <article class="step-card" id="measure">
+              <div class="step-label"><span class="step-num">2</span><strong>Measure</strong><span class="step-connector" aria-hidden="true"></span><span class="material-symbols-rounded step-next" aria-hidden="true">arrow_forward</span></div>
+              <div class="step-body">
+                <img src="assets/service-measure.jpg" alt="Wren expert measuring a kitchen" />
+                <p>A Wren expert will visit your home and measure your space for free.</p>
+                <a class="text-link" href="#measure"><span>Book a free home measure</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+              </div>
+            </article>
+            <article class="step-card" id="design">
+              <div class="step-label"><span class="step-num">3</span><strong>Design</strong><span class="step-connector" aria-hidden="true"></span><span class="material-symbols-rounded step-next" aria-hidden="true">arrow_forward</span></div>
+              <div class="step-body">
+                <img src="assets/service-design.jpg" alt="Customer viewing a kitchen design in virtual reality" />
+                <p>Explore up to 60 showroom displays and see your design in virtual reality.</p>
+                <a class="text-link" href="#design"><span>Book a design appointment</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+              </div>
+            </article>
+            <article class="step-card" id="install">
+              <div class="step-label"><span class="step-num">4</span><strong>Install</strong><span class="step-connector" aria-hidden="true"></span></div>
+              <div class="step-body">
+                <img src="assets/service-install.jpg" alt="Installer fitting a Wren kitchen" />
+                <p>We'll coordinate your kitchen installation and take care of the finishing touches.</p>
+                <a class="text-link" href="#install"><span>Explore installation</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare" aria-labelledby="compare-heading">
+        <div class="wrap">
+          <h2 class="section-title" id="compare-heading">How do Wren’s prices compare?</h2>
+          <p>See what eight units cost in each example. Your final price depends on your layout, finish and extras.</p>
+          <div class="compare-grid">
+            <article class="compare-card">
+              <h3>Wren vs Howdens</h3>
+              <p class="save">£120 less</p>
+              <p class="compare-note">for this eight-unit example</p>
+              <div class="price-row"><span>Wren Infinity Autograph</span><strong>£1,867</strong></div>
+              <div class="price-row"><span>Howdens Winterton</span><strong>£1,987</strong></div>
+              <p class="compare-note">Wren promotional price. Howdens estimates vary by branch.</p>
+              <a class="text-link" href="#compare"><span>Check Howdens comparison</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+            </article>
+            <article class="compare-card">
+              <h3>Wren vs B&amp;Q</h3>
+              <p class="save">£247 less</p>
+              <p class="compare-note">for this eight-unit example</p>
+              <div class="price-row"><span>Wren Vogue Autograph</span><strong>£975</strong></div>
+              <div class="price-row"><span>B&amp;Q Stevia</span><strong>£1,222</strong></div>
+              <p class="compare-note">The B&amp;Q price includes required fittings and any advertised discounts.</p>
+              <a class="text-link" href="#compare"><span>Check B&amp;Q comparison</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+            </article>
+            <article class="compare-card">
+              <h3>Wren vs Magnet</h3>
+              <p class="save">£1,027 less</p>
+              <p class="compare-note">for this eight-unit example</p>
+              <div class="price-row"><span>Wren Infinity Autograph</span><strong>£1,998</strong></div>
+              <div class="price-row"><span>Magnet Nova</span><strong>£3,025</strong></div>
+              <p class="compare-note">Wren promotional price. Both prices include decorative panels and a plinth.</p>
+              <a class="text-link" href="#compare"><span>Check Magnet comparison</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+            </article>
+            <article class="compare-card">
+              <h3>Wren vs Wickes</h3>
+              <p class="save">£1,329 less</p>
+              <p class="compare-note">for this eight-unit example</p>
+              <div class="price-row"><span>Wren Vogue Autograph</span><strong>£935</strong></div>
+              <div class="price-row"><span>Wickes Bespoke Melrose</span><strong>£2,264</strong></div>
+              <p class="compare-note">Selected units only. Decorative panels and plinths are extra.</p>
+              <a class="text-link" href="#compare"><span>Check Wickes comparison</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+            </article>
+          </div>
+          <div class="compare-foot">
+            <p class="fine-print">Prices exclude appliances, sinks, taps, worktops, handles and accessories. Delivery costs vary.</p>
+            <a class="btn btn-secondary" href="#compare">Estimate my kitchen price <span class="material-symbols-rounded">arrow_forward</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="awards" aria-labelledby="awards-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title" id="awards-heading">Our awards &amp; accreditations</h2>
+            <a class="text-link" href="#awards"><span>Explore our awards</span> <span class="material-symbols-rounded">arrow_forward</span></a>
+          </div>
+          <div class="awards">
+            <article class="award">
+              <img src="assets/award-badge-fira-product.png" alt="FIRA Gold product certification" />
+              <strong>FIRA Gold</strong>
+              <span>Product certification</span>
+            </article>
+            <article class="award">
+              <img src="assets/award-badge-made-in-britain.png" alt="Made in Britain" />
+              <strong>Made in Britain</strong>
+              <span>Manufacturing</span>
+            </article>
+            <article class="award">
+              <img src="assets/award-badge-bifis-winner.png" alt="BIFIS Awards 2026 winner" />
+              <strong>BIFIS winner 2026</strong>
+              <span>National Kitchen Retailer of the Year</span>
+            </article>
+            <article class="award">
+              <img src="assets/award-badge-fira-install.png" alt="FIRA Gold installation certification" />
+              <strong>FIRA Gold</strong>
+              <span>Installation certification</span>
+            </article>
+            <article class="award">
+              <img src="assets/award-badge-wff.png" alt="Worktop Fabricators Federation" />
+              <strong>WFF member</strong>
+              <span>Worktop Fabricators Federation</span>
+            </article>
+            <article class="award">
+              <img src="assets/award-badge-bifis-registered.png" alt="BIFIS registered" />
+              <strong>BIFIS registered</strong>
+              <span>Fitted interiors specialist</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery" aria-labelledby="gallery-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="gallery-heading">Our customers' dream kitchen looks</h2>
+              <p>See how more of our customers have made a Wren kitchen the heart of their homes<br />We've received hundreds of fantastic photos of real customers' #Wrenovations and it's amazing to see how each kitchen fits every customer's unique style.</p>
+            </div>
+            <a class="btn btn-secondary" href="#gallery">View all customer stories</a>
+          </div>
+          <div class="gallery">
+            <div class="gallery-col">
+              <figure class="gallery-card tall">
+                <img src="assets/gallery-sam.jpg" alt="Sam Holland in his Shaker Chelsea kitchen" />
+                <figcaption><strong>Sam Holland’s kitchen</strong><span>Shaker Chelsea Ermine</span></figcaption>
+              </figure>
+              <figure class="gallery-card">
+                <img src="assets/gallery-laura.jpg" alt="Laura's Shaker Chelsea kitchen" />
+                <figcaption><strong>Laura's kitchen</strong><span>Shaker Chelsea</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-col">
+              <figure class="gallery-card">
+                <img src="assets/gallery-martin.jpg" alt="Martin and Rachel with their daughter in their kitchen" />
+                <figcaption><strong>Martin and Rachel’s kitchen</strong><span>Shaker Chelsea Ermine</span></figcaption>
+              </figure>
+              <figure class="gallery-card tall">
+                <img src="assets/gallery-stephen.jpg" alt="Stephen Bunting in his Infinity Shaker Classic kitchen" />
+                <figcaption><strong>Stephen Bunting's kitchen</strong><span>Shaker Classic</span></figcaption>
+              </figure>
+            </div>
+            <div class="gallery-col">
+              <figure class="gallery-card tall">
+                <img src="assets/gallery-jane.jpg" alt="Jane with a mug in her orange Contour kitchen" />
+                <figcaption><strong>Jane's kitchen</strong><span>Contour</span></figcaption>
+              </figure>
+              <figure class="gallery-card">
+                <img src="assets/gallery-olivia.jpg" alt="Olivia at her kitchen island" />
+                <figcaption><strong>Olivia's kitchen</strong><span>Shaker Classic Ermine &amp; Shaker Super Slim</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tint" id="reviews" aria-labelledby="reviews-heading">
+        <div class="wrap">
+          <h2 class="feature-title reviews-heading" id="reviews-heading">What our customers say about Wren</h2>
+          <div class="review-meta">
+            <span class="trustpilot-mark"><span class="material-symbols-rounded">star</span> Trustpilot</span>
+            <strong>4.5 out of 5</strong>
+            <span>· 106,479 reviews</span>
+          </div>
+          <div class="review-grid" id="review-grid"></div>
+          <div class="dots" id="review-dots" aria-label="Review pages"></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="newsletter" aria-labelledby="newsletter-heading">
+      <div class="wrap newsletter-inner">
+        <p id="newsletter-heading">Subscribe to our newsletter to get the latest offers and kitchen design trends</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="skip-link" for="email">Email address</label>
+          <div class="email-field">
+            <span class="material-symbols-rounded">mail</span>
+            <input id="email" name="email" type="email" placeholder="Your email address" required />
+            <button type="submit">Subscribe <span class="material-symbols-rounded">arrow_forward</span></button>
+          </div>
+        </form>
+      </div>
+      <p class="wrap form-status" id="newsletter-status" role="status"></p>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <h2>Here to help</h2>
+            <ul>
+              <li><a href="#main">Wren FAQ</a></li>
+              <li><a href="#main">Unit warranty</a></li>
+              <li><a href="#main">Office warranty</a></li>
+              <li><a href="#reviews">Customer reviews</a></li>
+              <li><a href="#install">Installation guides</a></li>
+              <li><a href="#main">Contact us</a></li>
+              <li><a href="#main">Media enquiries</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Ways to shop</h2>
+            <ul>
+              <li><a href="#measure">Book your appointment</a></li>
+              <li><a href="#brochure">Request a free brochure</a></li>
+              <li><a href="#main">Finance Options</a></li>
+              <li><a href="#showrooms">Showrooms</a></li>
+              <li><a href="#measure">Home appointment service</a></li>
+              <li><a href="#main">Recommend a friend</a></li>
+              <li><a href="#main">Delivery information</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>About us</h2>
+            <ul>
+              <li><a href="#main">The Wren way</a></li>
+              <li><a href="#main">Careers @ Wren Kitchens</a></li>
+              <li><a href="#main">Sitemap</a></li>
+              <li><a href="#main">Become an installer</a></li>
+              <li><a href="#main">Why choose Wren?</a></li>
+              <li><a href="#main">Made for Living campaign</a></li>
+              <li><a href="#awards">Awards &amp; accreditations</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Social</h2>
+            <div class="socials">
+              <a href="#main" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+              <a href="#main" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 5 12 5 12 5s-6 0-7.7.3A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9C6 19 12 19 12 19s6 0 7.7-.3a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+              <a href="#main" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM17.2 6.6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg></a>
+              <a href="#main" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h4.2l4 5.5L16.8 4H20l-6.3 7.3L20.2 20H16l-4.3-5.9L7 20H3.8l6.7-7.8L4 4z"/></svg></a>
+              <a href="#main" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.7-.2-1.9 0-2.7l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.2-3.8-3.1 0-5 2.3-5 4.8 0 .9.3 1.5.7 2 .2.2.2.3.1.6l-.2.9c-.1.3-.3.4-.6.3-1.6-.7-2.3-2.4-2.3-4.4 0-3.3 2.8-7.2 8.3-7.2 4.4 0 7.3 3.2 7.3 6.6 0 4.5-2.5 7.9-6.2 7.9-1.2 0-2.4-.7-2.8-1.4l-.8 2.9c-.3 1-.9 2-1.4 2.8A9 9 0 1 0 12 3z"/></svg></a>
+              <a href="#main" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 4c.4 2.4 1.8 4 4 4.3V11c-1.5 0-2.8-.5-4-1.3V15a5 5 0 1 1-5-5c.3 0 .7 0 1 .1v2.6A2.5 2.5 0 1 0 12.5 15V4H14z"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-base">
+          <div>
+            <p>Copyright © 2026 - Company Reg. No. 06799478 VAT No. 977 7696 30<br />Wren Kitchens Limited, The Nest, Falkland Way, Barton-upon-Humber, DN18 5RL</p>
+            <p><a href="#main">Privacy and legal hub</a> · <a href="#main">Complaints policy</a></p>
+          </div>
+          <div class="footer-logos">
+            <img src="assets/footer-trading.png" alt="Trading Standards" />
+            <img src="assets/footer-fira.png" alt="FIRA Gold Certification" />
+            <img src="assets/footer-ombudsman.png" alt="The Furniture Ombudsman" />
+            <img src="assets/footer-made-uk.png" alt="Made in UK" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="contact-fab" type="button">Contact us</button>
+    <script src="js/main.js?v=7"></script>
+  </body>
+</html>
