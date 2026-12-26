@@ -72,3 +72,6 @@ header{position:absolute;top:100dvh;left:3%;width:94%}nav{position:absolute;top:
 .move{font-size:.8rem}.move span{width:2.6rem}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media(max-width:960px){.counter span{display:none}}
+@media(max-width:360px){.tools button{width:2rem}.counter{padding-left:.35rem;margin-left:0;font-size:.83rem}h1{font-size:.92rem}}
+@media(max-width:800px) and (orientation:portrait){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:.85rem}nav a{min-height:2.8rem}}

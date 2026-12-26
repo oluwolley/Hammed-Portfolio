@@ -3,16 +3,17 @@ const byId = id => document.getElementById(id);
 const slide = byId('slide'), art = byId('art'), prev = byId('prev'), next = byId('next');
 const dialog = byId('detail'), viewport = byId('viewport'), zoomPage = byId('zoomPage');
 const chapters = [...document.querySelectorAll('nav a')];
-const src = n => '/Wren-casestudy/pages/' + n + '.png';
+const src = n => '/Wren-casestudy/pages/' + n + '.png?v=hiring1';
 let current = 0, scale = 1, start;
 const cache = new Map();
 
 function link(item, overlay) {
   const a = document.createElement('a');
   a.href = item.url;
-  a.target = '_blank';
+  const external = !item.url.startsWith('#');
+  if (external) a.target = '_blank';
   a.rel = 'noopener noreferrer';
-  a.setAttribute('aria-label', item.label + ' (opens in new tab)');
+  a.setAttribute('aria-label', item.label + (external ? ' (opens in new tab)' : ''));
   if (!overlay) a.textContent = item.label;
   else {
     a.className = 'hotspot';
@@ -137,23 +138,41 @@ function paintLeaf(ctx, image, progress) {
   ctx.restore();
 }
 
+const mainCount = 15;
+const mainChapters = chapters.map(a => [Number(a.hash.slice(1)), a.textContent]);
+const supportingChapters = [
+  [1, 'Main presentation'], [16, 'Background'], [18, 'Research notes'],
+  [22, 'Wireframes'], [28, 'Style guide and gallery']
+];
+
 function render() {
   const hash = Number(location.hash.slice(1));
   const n = Number.isInteger(hash) && hash >= 1 && hash <= pages.length ? hash : 1;
   if (n === current) return;
   if (dialog.open) dialog.close();
   const page = pages[n - 1];
-  const title = 'Page ' + n + ' of ' + pages.length + ' · ' + page.title;
+  const supporting = n > mainCount;
+  const label = supporting ? 'Supporting slide' : 'Page';
+  const total = supporting ? pages.length - mainCount : mainCount;
+  const number = (supporting ? 'A' : '') + String(supporting ? n - mainCount : n).padStart(2, '0');
+  const title = label + ' ' + number + ' of ' + total + ' · ' + page.title;
   const turn = prepareTurn(n < current);
   current = n;
   document.title = page.title + ' · Wren Kitchens · Hammed Shotola';
-  byId('number').textContent = String(n).padStart(2,'0');
+  byId('section').textContent = label + ' ';
+  byId('number').textContent = number;
+  byId('total').textContent = '/ ' + total;
   byId('status').textContent = title;
   const focused = document.activeElement;
   prev.disabled = n === 1;
   next.disabled = n === pages.length;
   if (focused === prev && prev.disabled) next.focus({preventScroll:true});
   if (focused === next && next.disabled) prev.focus({preventScroll:true});
+  const menu = supporting ? supportingChapters : mainChapters;
+  menu.forEach(([target, text], index) => {
+    chapters[index].href = '#' + target;
+    chapters[index].textContent = text;
+  });
   const selected = chapters.filter(a => Number(a.hash.slice(1)) <= n).pop();
   for (const a of chapters) {
     if (a === selected) a.setAttribute('aria-current','step');

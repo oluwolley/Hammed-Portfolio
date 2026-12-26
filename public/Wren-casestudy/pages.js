@@ -1,17 +1,205 @@
 const pages = [
   {
-    "title": "Cover",
+    "title": "Wren Kitchens homepage redesign",
     "texts": [
-      "Wren Kitchen",
-      "This is a case study showcasing the \nredesign of Wren Kitchen website"
+      "Wren Kitchens homepage redesign",
+      "How could shoppers compare kitchen prices\nand understand what each offer includes?",
+      "Hammed Shotola · Independent product design concept"
     ],
     "links": []
   },
   {
-    "title": "About Wren",
+    "title": "The homepage brief",
     "texts": [
-      "Wren Kitchen?",
-      "Wren Kitchen is a manufacturer, and  retailer of fitted kitchens \nand bedroom.Wren Kitchens was founded in 2009 and the \ncompany is based in Nest in Barton-upon-Humber, UK\n\nWren is arguably the No. 1 Kitchen provider in the UK with 106 stores\nand employing over 4000 People"
+      "The homepage brief",
+      "How could shoppers find a kitchen, understand an offer and get help with an order while Wren’s seasonal campaign stayed visible?\n\nI focused on what people could do from the homepage. Booking an appointment and resolving an order issue would still involve other teams and systems."
+    ],
+    "links": []
+  },
+  {
+    "title": "My role and approach",
+    "texts": [
+      "My role and approach",
+      "I analysed 80 Trustpilot reviews, walked through 11 customer journeys and compared Wren with four competitors. I audited the homepage on desktop and mobile, explored alternative layouts and developed a homepage prototype."
+    ],
+    "links": []
+  },
+  {
+    "title": "Trustpilot review analysis",
+    "texts": [
+      "Trustpilot review analysis",
+      "I identified 18 themes across 80 Trustpilot reviews. Of these reviews, 60 had one to three stars and 20 had five stars. Each could cover several themes.",
+      "SELECTED THEMES FROM 80 REVIEWS",
+      "45 — Support or escalation",
+      "14 — Product information and expectations",
+      "9 — Digital replacement requests or claims",
+      "4 — Price comparisons",
+      "I used these patterns to decide what to investigate on the site. The sample cannot tell us how common these issues are among all customers."
+    ],
+    "links": [
+      {
+        "label": "View the review analysis",
+        "url": "https://docs.google.com/spreadsheets/d/1sY7w35eOws2b7DPN9ZqmIoxjQgEpC2_Z/edit?usp=sharing&ouid=103195834268296069305&rtpof=true&sd=true",
+        "x": 114,
+        "y": 771,
+        "w": 236,
+        "h": 36
+      }
+    ]
+  },
+  {
+    "title": "What I found in 11 walkthroughs",
+    "texts": [
+      "What I found in 11 walkthroughs",
+      "I followed each route myself, stopping before I had to enter personal details or sign in. These four observations shaped the brief.",
+      "Find a kitchen — Filtering for Shaker kitchens reduced the results from 780 to 359.",
+      "Estimate a price — Before I selected any units, the £159 total covered delivery alone.",
+      "Book a consultation — The online form asked for contact details before showing available times.",
+      "Get help with an order — I found the steps for escalating a problem in the complaints policy."
+    ],
+    "links": [
+      {
+        "label": "Read all 11 walkthroughs",
+        "url": "https://app.notion.com/p/oluwolley/Wren-Kitchens-Website-journey-evaluation-43e942ffcb24801d873afdf80c92509c?source=copy_link",
+        "x": 114,
+        "y": 776,
+        "w": 235,
+        "h": 36
+      }
+    ]
+  },
+  {
+    "title": "What I prioritised",
+    "texts": [
+      "What I prioritised",
+      "I focused on decisions the homepage could support directly. Shoppers could choose an offer, explore a style and see what a price example included.\n\nSupport came up most often. I could make help easier to find, but resolving a claim would require changes beyond the homepage."
+    ],
+    "links": []
+  },
+  {
+    "title": "Before the redesign",
+    "texts": [
+      "Before the redesign",
+      "The homepage showed a range of percentage savings. To find out which units counted and what the price excluded, I had to open a separate comparison."
+    ],
+    "links": []
+  },
+  {
+    "title": "What does £120 less buy?",
+    "texts": [
+      "What does £120 less buy?",
+      "In this example, eight units cost £1,867 at Wren and £1,987 at Howdens. I put the prices together and listed exclusions below. These figures illustrate the layout.",
+      "Eight-unit examples show savings of £120 against Howdens, £247 against B&Q, £1,027 against Magnet and £1,329 against Wickes. Appliances, sinks, taps, worktops, handles and accessories are excluded. Delivery costs vary."
+    ],
+    "links": []
+  },
+  {
+    "title": "Six offers, one at a time",
+    "texts": [
+      "Six offers, one at a time",
+      "I kept the campaign but moved the offer into text beside the photo. Six named shortcuts let shoppers choose an offer without waiting. The trade-off is a taller section."
+    ],
+    "links": []
+  },
+  {
+    "title": "Choosing a style and finish",
+    "texts": [
+      "Choosing a style and finish",
+      "I chose one large preview over a grid so shoppers could inspect a style in detail. The demo changes the colour label and swatch. Updating the photo is still to come."
+    ],
+    "links": []
+  },
+  {
+    "title": "Can shoppers check the reviews?",
+    "texts": [
+      "Can shoppers check the reviews?",
+      "I paired three selected five-star reviews with links to Trustpilot. The links are placeholders in the demo. I’d connect them to the original reviews and show when the rating was recorded."
+    ],
+    "links": []
+  },
+  {
+    "title": "What changed and what remains",
+    "texts": [
+      "What changed and what remains",
+      "I redesigned the homepage. The rest of the buying and aftercare journeys are still outside the scope of this concept.",
+      "Discovery. I made search more prominent and gave all six offers visible names. I kept the room tabs and the four buying steps.\nPricing. I replaced percentage ranges with worked examples. The prices need dated sources and matching specifications before publication.\nSupport. In 45 reviews, people mentioned support or escalation. I added a persistent contact button to the demo. It still needs a route to order help, replacements and complaints."
+    ],
+    "links": []
+  },
+  {
+    "title": "What I’d test next",
+    "texts": [
+      "What I’d test next",
+      "I haven’t tested this concept with customers yet. I’d compare the existing homepage and the prototype using the same three tasks.",
+      "Find the free home measure using a keyboard. I’d record task completion and any lost focus, then check the offer names with a screen reader.\nExplain the £120 saving. I’d check whether shoppers can identify the eight-unit example and tell me if worktops are included.\nFind help for a damaged door. Once the contact route is connected, I’d record the first click and whether people reach the right support team.",
+      "What would change my design?",
+      "If shoppers still assume worktops are included, I’d move the exclusions into each comparison card and test again."
+    ],
+    "links": []
+  },
+  {
+    "title": "Explore the design",
+    "texts": [
+      "Explore the design",
+      "Try switching offers and browsing room categories. This is an independent prototype. Booking, support and external review links are unfinished."
+    ],
+    "links": [
+      {
+        "label": "View the final screens in Figma",
+        "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=35-115589",
+        "x": 114,
+        "y": 231,
+        "w": 440,
+        "h": 52
+      },
+      {
+        "label": "Open the Figma prototype",
+        "url": "https://www.figma.com/proto/tHWZ3congKhgM874YRvH79/Wren?node-id=35-115589&scaling=contain",
+        "x": 114,
+        "y": 303,
+        "w": 382,
+        "h": 52
+      },
+      {
+        "label": "Try the coded homepage demo",
+        "url": "https://hammedshotola.com/Wren-Redesign",
+        "x": 114,
+        "y": 375,
+        "w": 447,
+        "h": 52
+      },
+      {
+        "label": "Browse the supporting slides",
+        "url": "#16",
+        "x": 114,
+        "y": 447,
+        "w": 415,
+        "h": 52
+      }
+    ]
+  },
+  {
+    "title": "Thank you",
+    "texts": [
+      "Thank you",
+      "Hammed Shotola · Product designer"
+    ],
+    "links": [
+      {
+        "label": "hammedshotola.com",
+        "url": "https://hammedshotola.com/",
+        "x": 508,
+        "y": 491,
+        "w": 265,
+        "h": 48
+      }
+    ]
+  },
+  {
+    "title": "About Wren Kitchens",
+    "texts": [
+      "About Wren Kitchens",
+      "Wren Kitchens designs and sells fitted kitchens and bedrooms. Its homepage serves people at very different stages, from choosing a style to looking for help with an existing order."
     ],
     "links": []
   },
@@ -19,349 +207,187 @@ const pages = [
     "title": "Why Wren",
     "texts": [
       "Why Wren",
-      "I chose Wren not just because it is the UK’s leading kitchen provider, \nbut because I genuinely admire its design-focused culture. \nAfter first visiting with a friend who was attending an interview \nand seeing how thoughtfully the environment was designed, \nI knew I wanted to work there and have followed the company ever since"
+      "On my first visit to Wren, I noticed how much care had gone into the space. It made me curious about how customers experience Wren online, especially when making a purchase as complex as a kitchen."
     ],
     "links": []
   },
   {
-    "title": "Why redesign",
+    "title": "Six offers in one image",
     "texts": [
-      "Why the Redesign",
-      "Buying a kitchen is a complex decision. Customers need to understand their options, make informed financial decisions and access  support throughout their journey\n\nObjective: Create a more intuitive, transparent and accessible digital experience that supports customers from discovery through to aftercare."
+      "Six offers in one image",
+      "The sale image showed six offers, but its alternative text said only “Kitchen”. \nDuring keyboard navigation, focus also moved to an inactive slide. \nI wanted customers to find each offer by name and choose when to move on."
     ],
     "links": []
   },
   {
-    "title": "Approach",
+    "title": "What already worked",
     "texts": [
-      "What did I do",
-      "Trustpilot review analysis:  Understand customer experiences and pain points.\nUX/UI audit: Identify usability issues within the existing website.\nWebsite journey evaluation:  Understand friction across key customer tasks.\nCompetitor benchmarking: Identify relevant industry design patterns.\nAccessibility and mobile evaluation:  Identify barriers to an inclusive experience."
+      "What already worked",
+      "The room tabs worked in my desktop walkthrough. The four steps also explained what Wren offers at each stage. I kept that sequence \nand moved the room tabs closer to the heading."
     ],
     "links": []
   },
   {
-    "title": "Trustpilot review",
+    "title": "Where the offer terms appeared",
     "texts": [
-      "Trustpilot review",
-      "80 customer reviews · 18 themes identified",
-      "45 — Support and escalation",
-      "21 — Pricing and product expectations",
-      "9 — Digital replacement / claims",
-      "8 — Offer / policy eligibility",
-      "6 — Appointment handover",
-      "5 — Refund concerns",
-      "4 — Price comparison"
+      "Where the offer terms appeared",
+      "I found key finance conditions near the footer, far from the promotion. I’d put the eligibility rules beside the offer and link to the full terms."
+    ],
+    "links": []
+  },
+  {
+    "title": "What I learnt from competitors",
+    "texts": [
+      "What I learnt from competitors",
+      "I compared Wren with Magnet, Wickes, B&Q and IKEA. Magnet’s estimator separates cost choices such as appliances and installation. IKEA breaks buying a kitchen into steps. For Wren, I kept the four buying steps and made the scope of each price example visible.",
+      "Three opportunities beyond the homepage",
+      "Show a running estimate that separates units, appliances and fitting. Flag missing costs before showing a total.\nLet people check appointment times before entering contact details, where scheduling allows.\nLet shoppers save a plan and show what their designer will receive before the consultation."
     ],
     "links": [
       {
-        "label": "Other reviews",
-        "url": "https://docs.google.com/spreadsheets/d/1sY7w35eOws2b7DPN9ZqmIoxjQgEpC2_Z/edit?usp=sharing&ouid=103195834268296069305&rtpof=true&sd=true",
-        "x": 130,
-        "y": 774,
-        "w": 137,
-        "h": 32
-      }
-    ]
-  },
-  {
-    "title": "Homepage audit",
-    "texts": [
-      "Homepage UX Audit",
-      "The homepage audit identified three key areas for improvement:",
-      "Visual hierarchy: Promotions compete with essential customer tasks.\nAccessibility: Hidden keyboard focus and inadequately labelled controls\nNavigation: Existing-customer support is not prominently signposted."
-    ],
-    "links": []
-  },
-  {
-    "title": "Audit 02",
-    "texts": [
-      "Homepage UX Audit",
-      "Discovery and buying steps. The existing design lets shoppers switch between kitchens, bedrooms and living spaces. Colour swatches aid browsing, and the four steps explain how to browse, measure, design and install."
-    ],
-    "links": []
-  },
-  {
-    "title": "Audit 03",
-    "texts": [
-      "Homepage UX Audit",
-      "Planning, comparison and social proof. Icon labels and search behaviour vary by browser. Comparison percentages lack details about the products and exclusions. Award logos take up a large part of the page."
-    ],
-    "links": []
-  },
-  {
-    "title": "Audit 04",
-    "texts": [
-      "Homepage UX Audit",
-      "Offer terms and support. Key finance and pricing conditions should appear next to the offers they qualify. Recommendations are most useful when they reflect the visitor’s interests."
-    ],
-    "links": []
-  },
-  {
-    "title": "Journey evaluation",
-    "texts": [
-      "Website journey evaluation",
-      "I evaluated 11 Wren Kitchens website journeys, from browsing and estimating costs to booking appointments. Below are the main issues and opportunities I identified",
-      "Product discovery — Category filters work well.",
-      "Price estimation — Incomplete estimates may create confusion.",
-      "Customer support — Escalation routes are difficult to discover.",
-      "Appointment booking — Contact information requested before \navailability in the tested online route."
-    ],
-    "links": [
-      {
-        "label": "Evaluation Journey",
-        "url": "https://app.notion.com/p/oluwolley/Wren-Kitchens-Website-journey-evaluation-43e942ffcb24801d873afdf80c92509c?source=copy_link",
-        "x": 109,
-        "y": 771,
-        "w": 261,
-        "h": 32
-      }
-    ]
-  },
-  {
-    "title": "Competitor benchmarking",
-    "texts": [
-      "Competitor Benchmarking",
-      "I benchmarked Wren Kitchens against Magnet, Wickes, B&Q and IKEA across the kitchen-buying journey: browsing, estimating costs, arranging design, continuing a project, and getting installation help.",
-      "Main opportunities for Wren:",
-      "Make cost estimates clearer, with running totals and explicit inclusions, exclusions and unknowns.\nExplain appointment purpose and outcomes, and where possible show availability before asking for contact details.\nLet customers save, share or resume designs, and clarify what carries into a consultation\nOrganize the experience around customer needs; browse, estimate, plan, book or manage an existing project.\nMake existing-customer support, replacement parts and installation guidance easier to find."
-    ],
-    "links": [
-      {
-        "label": "Competitor Benchmarking",
+        "label": "View the competitor comparison",
         "url": "https://app.notion.com/p/oluwolley/Wren-Kitchens-Competitor-benchmarking-43e942ffcb24803994a6f898fa6e15f5?source=copy_link",
-        "x": 109,
-        "y": 764,
-        "w": 261,
-        "h": 32
+        "x": 114,
+        "y": 755,
+        "w": 317,
+        "h": 36
       }
     ]
   },
   {
-    "title": "Design direction",
+    "title": "Why I chose two rows",
     "texts": [
-      "Proposed Design Direction",
-      "While the research revealed several opportunities for improvement. The redesign focuses on addressing key usability issues and shifting from a promotion-led to a task-led experience.",
-      "The Objective of this design is",
-      "Simplify discovery: \nHelp customers find the right products and next steps.\nBuild customer confidence: \nMake pricing, inclusions and offers transparent.\nImprove accessibility:\nMake core journeys usable across different needs.\nStrengthen customer support:\nProvide clear pathways to aftercare and assistance."
-    ],
-    "links": []
-  },
-  {
-    "title": "Wireframes 01",
-    "texts": [
-      "Low-fidelity Design",
-      "Four header layouts explore prominent search, room navigation, service shortcuts and appointment booking."
+      "Why I chose two rows",
+      "A third row gave services more room but pushed the offers down. Two rows kept search prominent and booking visible."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Wireframes 02",
+    "title": "One offer or three cards?",
     "texts": [
-      "Low-fidelity Design",
-      "Two hero concepts compare a large offer with six selectable thumbnails against a carousel of individual cards."
+      "One offer or three cards?",
+      "The cards showed three offers at once. The larger feature gave me room to explain one offer and name all six below it."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Wireframes 03",
+    "title": "What a static grid offered",
     "texts": [
-      "Low-fidelity Design",
-      "A Winter Sale panel with five photo links and an alternative featured-room layout with text links for other offers."
+      "What a static grid offered",
+      "The grid needed no carousel controls. I’d test which layout helps people find the free home measure and explain the sale terms."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Wireframes 04",
+    "title": "Browsing by style and colour",
     "texts": [
-      "Low-fidelity Design",
-      "The category rail puts room filters beneath the heading and shows a colour selector on each category photograph."
+      "Browsing by style and colour",
+      "The horizontal layout shows several styles at once. Each card names the style and puts its finish selector on the photograph."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Wireframes 05",
+    "title": "Six styles side by side",
     "texts": [
-      "Low-fidelity Design",
-      "The style explorer places a category list beside a large preview with a finish selector and a link to the selected range."
+      "Six styles side by side",
+      "A grid makes it easy to compare categories, but each photo leaves less room to inspect a finish. I chose the larger preview."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Wireframes 06",
+    "title": "Why I chose a larger preview",
     "texts": [
-      "Low-fidelity Design",
-      "A room sidebar filters six illustrated kitchen categories. Each has a short description, a finish selector and a link."
+      "Why I chose a larger preview",
+      "A list keeps other styles in reach while one image shows the selected finish in detail. Comparing two styles takes another click."
     ],
     "links": [
       {
-        "label": "Low Fidelity Design",
+        "label": "View wireframes",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-99238",
-        "x": 116,
-        "y": 193,
-        "w": 189,
-        "h": 32
+        "x": 991,
+        "y": 149,
+        "w": 175,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Style guide",
+    "title": "A guide for one homepage",
     "texts": [
-      "Hi-fidelity design",
-      "The homepage style guide covers colour, typography, layout, navigation, campaigns, product discovery, services, prices and trust signals."
+      "A guide for one homepage",
+      "I used Wren’s public site as a reference for type and colour. I limited the guide to the patterns I needed for the homepage."
     ],
     "links": [
       {
-        "label": "Style Guide",
+        "label": "View style guide",
         "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=32-105137",
-        "x": 116,
-        "y": 193,
-        "w": 115,
-        "h": 32
+        "x": 995,
+        "y": 149,
+        "w": 171,
+        "h": 40
       }
     ]
   },
   {
-    "title": "Final design 01",
+    "title": "Inside real kitchens",
     "texts": [
-      "Hi-fidelity design",
-      "The redesigned homepage places search and appointment booking above a featured kitchen offer, with six selectable offers and manual carousel controls."
-    ],
-    "links": []
-  },
-  {
-    "title": "Final design 02",
-    "texts": [
-      "Hi-fidelity design",
-      "Room tabs and a category list let shoppers preview kitchen finishes. The next section shows the four steps from browsing to installation."
-    ],
-    "links": []
-  },
-  {
-    "title": "Final design 03",
-    "texts": [
-      "Hi-fidelity design",
-      "Four cards compare example kitchen-unit prices at Howdens, B&Q, Magnet and Wickes. A compact row of six award and accreditation marks follows."
-    ],
-    "links": []
-  },
-  {
-    "title": "Final design 04",
-    "texts": [
-      "Hi-fidelity design",
-      "A customer gallery pairs six kitchen photographs with the owners’ stories."
-    ],
-    "links": []
-  },
-  {
-    "title": "Final design 05",
-    "texts": [
-      "Hi-fidelity design",
-      "Three customer reviews link to Trustpilot. A newsletter form and grouped footer links follow."
-    ],
-    "links": []
-  },
-  {
-    "title": "Conclusion",
-    "texts": [
-      "Conclusion",
-      "What did I do?",
-      "Simplify product discovery by refining the navigation, hero section and dropdown menus to create a clearer, more intuitive browsing experience.\nBuild customer confidence through transparent price comparisons that clearly communicate potential savings and what is included.\nImprove accessibility by replacing image-only promotional content with meaningful text and imagery, designed to support screen readers and keyboard navigation.\nStrengthen customer support by providing clear, easily discoverable pathways to aftercare and assistance.\nPrioritise a task-led experience by reducing the prominence of promotional content while maintaining a balance between customer needs and commercial objectives"
-    ],
-    "links": []
-  },
-  {
-    "title": "Reflections",
-    "texts": [
-      "Conclusion",
-      "What I did not do",
-      "Fully redesign the Structure the website\nChange all the design components or style guides\nChange the content of the website\nI did not do Post design usability test which I believe will be great to validate my ideas",
-      "This is  how I will know if this redesign is successful",
-      "Improved task completion.\nBetter understanding of pricing and offers.\nEasier access to customer support.\nImproved keyboard accessibility."
-    ],
-    "links": []
-  },
-  {
-    "title": "Helpful links",
-    "texts": [
-      "Helpful Link"
+      "Inside real kitchens",
+      "The gallery pairs each kitchen with its owner and range. I’d test whether shoppers can recognise a style they like and find the matching collection."
     ],
     "links": [
       {
-        "label": "Hi-Fidelity Design",
-        "url": "https://www.figma.com/design/tHWZ3congKhgM874YRvH79/Wren?node-id=35-115589",
-        "x": 112,
-        "y": 250,
-        "w": 301,
-        "h": 42
-      },
-      {
-        "label": "Prototype",
-        "url": "https://www.figma.com/proto/tHWZ3congKhgM874YRvH79/Wren?node-id=35-115589&scaling=contain",
-        "x": 112,
-        "y": 292,
-        "w": 301,
-        "h": 42
-      },
-      {
-        "label": "Live Website",
-        "url": "https://hammedshotola.com/Wren-Redesign",
-        "x": 112,
-        "y": 334,
-        "w": 301,
-        "h": 42
+        "label": "Back to the presentation",
+        "url": "#1",
+        "x": 836,
+        "y": 77,
+        "w": 240,
+        "h": 38
       }
     ]
-  },
-  {
-    "title": "Thank you",
-    "texts": [
-      "Thank you"
-    ],
-    "links": []
   }
 ];
